@@ -85,7 +85,7 @@ foreach( $資料樹[ $默文檔碼 ] as $node => $children )
 							continue;
 						$釋文parts = explode( '*', $釋文條 );
 						$釋文內容 .=  NL . '【' . $簡稱 . '】' .
-							$釋文parts[ 2 ];
+							$釋文parts[ 2 ] . '<br />';
 					}
 				}
 			}
