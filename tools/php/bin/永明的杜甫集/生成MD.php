@@ -106,6 +106,9 @@ if( $題解 != '' )
 	$content .= $題解 . NL;
 }
 $content .= $詩文 . NL;
+$content .= '---' . NL . NL;
+$content .= '生成此文檔之程式：' . NL;
+$content .= __FILE__;
 
 file_put_contents(
 	dirname( __DIR__, 5 ) . DIRECTORY_SEPARATOR .
