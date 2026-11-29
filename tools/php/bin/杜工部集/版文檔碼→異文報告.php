@@ -16,7 +16,7 @@ require_once(
 	 'functions.php' );
 	 
 $著述碼 = 'WANGZHU';
-$版文檔碼 = '0342';
+$版文檔碼 = '0122';
 $folder = dirname( __DIR__, 4 ) . DIRECTORY_SEPARATOR .
 	get_ctt_folder( $著述碼 ) . DIRECTORY_SEPARATOR;
 	
@@ -84,6 +84,7 @@ foreach( $默詩碼s as $默詩碼 )
 	
 	foreach( $mm樹 as $scope => $src_op )
 	{
+		//print_r( $src_op );
 		$parts = explode( ',', $scope );
 		
 		if( $是版組詩 )

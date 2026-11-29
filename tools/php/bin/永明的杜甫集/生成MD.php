@@ -63,7 +63,7 @@ foreach( $資料樹[ $默文檔碼 ] as $node => $children )
 	
 	elseif( intval( $node ) > 0 ) // 行碼
 	{
-		$行內容 = '';
+		$行內容 = "〚${node}〛";
 		$釋文內容 = '';
 		
 		foreach( $children as $k => $v )
