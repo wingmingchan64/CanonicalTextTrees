@@ -15,7 +15,7 @@ require_once(
 	 'functions.php' );
 	 
 $著述碼 = 'WANGZHU';
-$版文檔碼 = '0046';
+$版文檔碼 = '0029';
 $folder = dirname( __DIR__, 4 ) . DIRECTORY_SEPARATOR .
 	get_ctt_folder( $著述碼 ) . DIRECTORY_SEPARATOR;
 	
