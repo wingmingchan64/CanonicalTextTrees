@@ -59,7 +59,7 @@ php H:\github\CanonicalTextTrees\tools\php\bin\views\版本文檔碼→文賦.ph
 <pre>
 0004 遊龍門奉先寺
 
-已從招提遊。更宿招提境。隂壑生虛籟。月林散清影。天闕象緯逼。雲卧衣裳冷。欲覺聞晨鐘。令人發深省。
+已從招提遊。更宿招提境。隂壑生虚籟。月林散清影。天闕象緯逼。雲卧衣裳冷。欲覺聞晨鐘。令人發深省。
 </pre>
 
 ---
@@ -75,7 +75,8 @@ php H:\github\CanonicalTextTrees\tools\php\bin\views\版本文檔碼→文賦.ph
 ## 校對
 
 - 校記：<a href="https://github.com/wingmingchan64/CanonicalTextTrees/blob/main/corpus/dufu/%E6%9D%9C%E8%91%97%E8%BF%B0%E6%A0%A1%E8%A8%98/canonical_text/WANGZHU.txt">WANGZHU.txt</a>
-- 一校：王洙序記、卷一至卷六
+- 一校：王洙序記、卷二至卷六
+- 二校：卷一（以臺北國家圖書館藏本、上海圖書館藏宋本互校，差異見校記）
 
 ---
 
