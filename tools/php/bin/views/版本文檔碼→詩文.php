@@ -269,6 +269,7 @@ else
 
 if( $生成md )
 {
+	echo "生成md", NL;
 	/*
 	// a single 版文檔碼
 	file_put_contents(
