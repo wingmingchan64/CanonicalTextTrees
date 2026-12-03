@@ -16,7 +16,7 @@ require_once(
 	 'functions.php' );
 	 
 $著述碼 = 'WANGZHU';
-$版文檔碼 = '0122';
+$版文檔碼 = '0041';
 $folder = dirname( __DIR__, 4 ) . DIRECTORY_SEPARATOR .
 	get_ctt_folder( $著述碼 ) . DIRECTORY_SEPARATOR;
 	
@@ -59,33 +59,63 @@ $mmdata = array();
 foreach( $默詩碼s as $默詩碼 )
 {
 	$默文檔碼 = substr( $默詩碼, 0, 4 );
-	$正文樹 =
-		json_decode(
-			file_get_contents( 
-			$正文樹文件夾 . $默詩碼 . '.json' ), true );
+	
+	if( 是組詩( $默文檔碼 ) )
+	{
+		$正文樹 =
+			json_decode(
+				file_get_contents( 
+				$正文樹文件夾 . $默文檔碼 . '.json' ), true );
+	}
+	else
+	{
+		$正文樹 =
+			json_decode(
+				file_get_contents( 
+				$正文樹文件夾 . $默詩碼 . '.json' ), true );
+	}
 	添加標點符號( $正文樹 );
 	// 首碼
 	if( $是版組詩 )
 	{
-		$首碼 = 提取首碼( $默詩碼 );
-		$正文樹 = $正文樹[ $默文檔碼 ][ $首碼 ];
+		$首碼 = explode( '-', $默詩碼 )[ 1 ];
+		//echo $默文檔碼, NL;
+		//echo $首碼, NL;
+		
+		//$正文樹 = $正文樹[ $默文檔碼 ][ $首碼 ];
 		$行s = array_keys( $正文樹[ $默文檔碼 ][ $首碼 ] );
+		//$正文樹 = $正文樹[ $首碼 ];
+		//print_r( $行s );
 	}
 	else
 	{
 		$行s = array_keys( $正文樹[ $默文檔碼 ] );
+		//print_r( $行s );
+		//$正文樹 = $正文樹[ $默文檔碼 ];
 	}
-	
+		
 	foreach( $行s as $行 )
 	{
-		$mmdata[ "$行" ] = 
-			攤平樹文字_略過鍵( $正文樹[ $默文檔碼 ][ "$行" ] ) . NL;
+		if( $是版組詩 && intval( $行 ) > 0 )
+		{
+			//print_r( $正文樹[ $默文檔碼 ][ $首碼 ][ "$行" ] );
+			$mmdata[ "$行" ] = 
+				攤平樹文字_略過鍵( $正文樹[ $默文檔碼 ][ $首碼 ][ "$行" ] ) . NL;
+		}
+		elseif( intval( $行 ) > 0 )
+		{
+			//echo $行, NL;
+			$mmdata[ "$行" ] = 
+				攤平樹文字_略過鍵( $正文樹[ $默文檔碼 ][ "$行" ] ) . NL;
+		}
 	}
 	
+	// this part does not work properly for 組詩
 	foreach( $mm樹 as $scope => $src_op )
 	{
 		//print_r( $src_op );
 		$parts = explode( ',', $scope );
+		//print_r( $parts );
 		
 		if( $是版組詩 )
 		{
@@ -95,6 +125,7 @@ foreach( $默詩碼s as $默詩碼 )
 		{
 			$行 = $parts[ 1 ];
 		}
+		
 		$data = "\t" . 提取路徑字( $正文樹, $parts );
 		//print_r( $src_op );
 		
@@ -109,6 +140,7 @@ foreach( $默詩碼s as $默詩碼 )
 		{
 			$data .= '+';
 		}
+		
 		$data .= 提取ctt正文( $src ) . NL;
 		$mmdata[ $行 ] = $mmdata[ $行 ] . $data;
 	}

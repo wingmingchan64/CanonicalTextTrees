@@ -4,3 +4,4 @@
 {"scope":"歡","src_path":"WANGZHU,0020,1,7"}
 {"scope":"鄰","src_path":"WANGZHU,0020,1,8"}
 {"scope":"釣","src_path":"WANGZHU,0020,1,9"}
+{"scope":"沒","src_path":"WANGZHU,0020,1,10"}

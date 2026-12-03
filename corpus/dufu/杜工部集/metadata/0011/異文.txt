@@ -7,3 +7,4 @@
 {"scope":"畝","src_path":"WANGZHU,0011,1,10"}
 {"scope":"關","src_path":"WANGZHU,0011,1,11"}
 {"scope":"收","src_path":"WANGZHU,0011,1,12"}
+{"scope":"沒","src_path":"WANGZHU,0011,1,13"}

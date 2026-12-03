@@ -4,4 +4,3 @@
 {"scope":"世","src_path":"WANGZHU,0030,1,6"}
 {"scope":"並","src_path":"WANGZHU,0030,1,7"}
 {"scope":"迥","src_path":"WANGZHU,0030,1,8"}
-{"scope":"景","src_path":"WANGZHU,0030,1,9","op":"insert"}
