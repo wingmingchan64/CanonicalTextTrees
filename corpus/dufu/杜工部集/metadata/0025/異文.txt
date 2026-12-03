@@ -6,4 +6,4 @@
 {"scope":"0136,13,1,4","src_path":"WANGZHU,0025,1,8"}
 {"scope":"騎","src_path":"WANGZHU,0025,1,9"}
 {"scope":"瀟","src_path":"WANGZHU,0025,1,10"}
-{"scope":"高","src_path":"WANGZHU,0025,1,10"}
+{"scope":"高","src_path":"WANGZHU,0025,1,11"}
