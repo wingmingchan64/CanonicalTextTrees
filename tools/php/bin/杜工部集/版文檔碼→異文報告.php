@@ -16,7 +16,7 @@ require_once(
 	 'functions.php' );
 	 
 $著述碼 = 'WANGZHU';
-$版文檔碼 = '0041';
+$版文檔碼 = '0043';
 $folder = dirname( __DIR__, 4 ) . DIRECTORY_SEPARATOR .
 	get_ctt_folder( $著述碼 ) . DIRECTORY_SEPARATOR;
 	
@@ -111,7 +111,10 @@ foreach( $默詩碼s as $默詩碼 )
 	}
 	
 	// this part does not work properly for 組詩
-	foreach( $mm樹 as $scope => $src_op )
+	// 行s need sorting
+	$previous = '';
+	
+	foreach( $mm樹 as $scope => $src_ops )
 	{
 		//print_r( $src_op );
 		$parts = explode( ',', $scope );
@@ -120,29 +123,41 @@ foreach( $默詩碼s as $默詩碼 )
 		if( $是版組詩 )
 		{
 			$行 = $parts[ 2 ];
+			//echo $行, NL;
 		}
 		else
 		{
 			$行 = $parts[ 1 ];
 		}
 		
-		$data = "\t" . 提取路徑字( $正文樹, $parts );
-		//print_r( $src_op );
+		//print_r( $src_ops );
 		
-		$src = array_keys( $src_op )[ 0 ];
-		$op = $src_op[ $src ];
-		
-		if( $op == 'replace' )
+		foreach( $src_ops as $src => $op )
 		{
-			$data .= '=>';
+			$data = "\t" . 提取路徑字( $正文樹, $parts );
+			//$src = array_keys( $src_op )[ 0 ];
+			//$op = $src_op[ $src ];
+			
+			if( $op == 'replace' )
+			{
+				$data .= '=>';
+			}
+			elseif( $op == 'insert' )
+			{
+				$data .= '+';
+			}
+			
+			$data .= 提取ctt正文( $src ) . NL;
+			//echo $data, NL;
+			// both replace and insert
+			//if( $mmdata[ $行 ]
+			if( $data == $previous )
+			{
+				continue;
+			}
+			$mmdata[ $行 ] = $mmdata[ $行 ] . $data;
+			$previous = $data;
 		}
-		elseif( $op == 'insert' )
-		{
-			$data .= '+';
-		}
-		
-		$data .= 提取ctt正文( $src ) . NL;
-		$mmdata[ $行 ] = $mmdata[ $行 ] . $data;
 	}
 }
 
