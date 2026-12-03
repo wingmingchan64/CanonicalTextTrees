@@ -278,6 +278,9 @@ if( $生成md )
 		'# ' . $詩題contents . NL . NL . $詩文contents );
 	*/
 	/**/
+	$multiple_contents = str_replace( '【', '[',
+		str_replace( '】', ']', $multiple_contents ) );
+		
 	// multiple poems in a single file
 	file_put_contents(
 		$folder . 'views' . DIRECTORY_SEPARATOR .
