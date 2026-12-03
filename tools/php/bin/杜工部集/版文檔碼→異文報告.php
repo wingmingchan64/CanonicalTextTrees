@@ -13,9 +13,12 @@ require_once(
 	dirname( __DIR__, 2 ) . DIRECTORY_SEPARATOR .
 	'lib' . DIRECTORY_SEPARATOR .
 	 'functions.php' );
-	 
+
+check_argv( $argv, 2, "必須提供版本文檔碼" );
+$版文檔碼 = fix_doc_id( trim( $argv[ 1 ] ) );
+
 $著述碼 = 'WANGZHU';
-$版文檔碼 = '0029';
+//$版文檔碼 = '0047';
 $folder = dirname( __DIR__, 4 ) . DIRECTORY_SEPARATOR .
 	get_ctt_folder( $著述碼 ) . DIRECTORY_SEPARATOR;
 	

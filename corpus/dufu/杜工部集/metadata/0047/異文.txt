@@ -9,3 +9,5 @@
 {"scope":"戶","src_path":"WANGZHU,0047,1,12"}
 {"scope":"0841,9,1,1","src_path":"WANGZHU,0047,1,13"}
 {"scope":"0841,15,1,2","src_path":"WANGZHU,0047,1,13"}
+{"scope":"受","src_path":"WANGZHU,0047,1,14"}
+{"scope":"耽","src_path":"WANGZHU,0047,1,15"}
