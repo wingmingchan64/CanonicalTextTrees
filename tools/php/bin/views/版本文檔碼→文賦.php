@@ -13,31 +13,31 @@ require_once(
 	"函式.php" );
 
 $生成md  = true;
-//$卷次 = '六';
+//$卷次 = '一';
 
 $著述碼 = 'WANGZHU';
 $folder = dirname( __DIR__, 4 ) . DIRECTORY_SEPARATOR .
 	get_ctt_folder( $著述碼 ) . DIRECTORY_SEPARATOR;
 
-/*
+
 $卷碼陣列 = json_decode(
 	file_get_contents( $folder . '卷目_文檔碼.json' ),
 	true );
 [ $start, $end ] = $卷碼陣列[ $卷次 ];
 $multiple_contents = "# 卷${卷次}" . NL . NL;
-*/
+
 // a single 版文檔碼
-/**/
+/*
 check_argv( $argv, 2, "必須提供版本文檔碼" );
 $版文檔碼 = fix_doc_id( trim( $argv[ 1 ] ) );
-/**/
+*/
 
 // loop 版文檔碼
-/*
+
 for( $i = $start; $i <= $end; $i++ )
 {
 	$版文檔碼 = fix_doc_id( "$i" );
-*/	
+
 // common code
 /*
 $版詩碼s = $map[ $版文檔碼 ];
@@ -178,9 +178,9 @@ else
 		'## ' . $文賦contents . NL . NL;
 }
 
-/*
+
 } // end for loop
-*/
+
 
 if( $生成md )
 {

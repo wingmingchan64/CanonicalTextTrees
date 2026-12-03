@@ -13,7 +13,7 @@ require_once(
 	"函式.php" );
 
 $生成md  = true;
-$卷次 = '九';
+$卷次 = '一';
 
 $著述碼 = 'WANGZHU';
 $folder = dirname( __DIR__, 4 ) . DIRECTORY_SEPARATOR .

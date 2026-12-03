@@ -2,7 +2,6 @@
 /*
 php H:\github\CanonicalTextTrees\tools\php\bin\杜工部集\版文檔碼→異文報告.php
  */
-
 require_once( 
 	dirname( __DIR__, 5 ) . DIRECTORY_SEPARATOR .
 	'Dufu-Analysis' . DIRECTORY_SEPARATOR .
@@ -16,7 +15,7 @@ require_once(
 	 'functions.php' );
 	 
 $著述碼 = 'WANGZHU';
-$版文檔碼 = '0043';
+$版文檔碼 = '0046';
 $folder = dirname( __DIR__, 4 ) . DIRECTORY_SEPARATOR .
 	get_ctt_folder( $著述碼 ) . DIRECTORY_SEPARATOR;
 	
