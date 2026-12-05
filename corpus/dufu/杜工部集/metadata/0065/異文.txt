@@ -12,3 +12,4 @@
 {"scope":"還","src_path":"WANGZHU,0065,1,14"}
 {"scope":"關","src_path":"WANGZHU,0065,1,15"}
 {"scope":"眾","src_path":"WANGZHU,0065,1,16"}
+{"scope":"同","src_path":"WANGZHU,0065,1,17"}

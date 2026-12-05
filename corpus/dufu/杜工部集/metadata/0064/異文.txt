@@ -8,3 +8,5 @@
 {"scope":"虛","src_path":"WANGZHU,0064,1,9"}
 {"scope":"戶","src_path":"WANGZHU,0064,1,10"}
 {"scope":"倚","src_path":"WANGZHU,0064,1,11"}
+{"scope":"南","src_path":"WANGZHU,0064,1,12"}
+{"scope":"寇","src_path":"WANGZHU,0064,1,13"}
