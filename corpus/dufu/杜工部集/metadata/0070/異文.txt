@@ -7,3 +7,5 @@
 {"scope":"屋","src_path":"WANGZHU,0070,1,8","op":"insert"}
 {"scope":"0703,18,1,2","src_path":"WANGZHU,0070,1,9"}
 {"scope":"高","src_path":"WANGZHU,0070,1,10"}
+{"scope":"瓮","src_path":"WANGZHU,0070,1,11"}
+{"scope":"收","src_path":"WANGZHU,0070,1,12"}
