@@ -2,3 +2,4 @@
 {"scope":"疏","src_path":"WANGZHU,0062,1,4"}
 {"scope":"鄕","src_path":"WANGZHU,0062,1,5"}
 {"scope":"虛","src_path":"WANGZHU,0062,1,6"}
+{"scope":"纖","src_path":"WANGZHU,0062,1,7"}
