@@ -1,6 +1,6 @@
 <?php
 /*
-php H:\github\CanonicalTextTrees\tools\php\bin\杜工部集\生成後設資料樹.php 6
+php H:\github\CanonicalTextTrees\tools\php\bin\杜工部集\生成後設資料樹.php 
 
 When working with more than one 默文檔碼, do not use
 chars; use paths instead.
@@ -18,7 +18,7 @@ require_once(
 	 '函式.php' );
 
 $multi = true;
-$卷次 = '一';
+$卷次 = '二';
 
 if( !$multi )
 {

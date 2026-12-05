@@ -136,7 +136,17 @@ foreach( $默詩碼s as $默詩碼 )
 		
 		foreach( $src_ops as $src => $op )
 		{
-			$data = "\t" . 提取路徑字( $正文樹, $parts );
+			//echo $src, NL;
+			try
+			{
+				$data = "\t" . 提取路徑字( $正文樹, $parts );
+			}
+			catch( Exception $e )
+			{
+				print_r( $parts );
+				throw $e;
+			}
+			//echo $data, NL;
 			//$src = array_keys( $src_op )[ 0 ];
 			//$op = $src_op[ $src ];
 			
@@ -153,10 +163,12 @@ foreach( $默詩碼s as $默詩碼 )
 			//echo $data, NL;
 			// both replace and insert
 			//if( $mmdata[ $行 ]
+			/*
 			if( $data == $previous )
 			{
 				continue;
 			}
+			*/
 			$mmdata[ $行 ] = $mmdata[ $行 ] . $data;
 			$previous = $data;
 		}
