@@ -113,6 +113,7 @@ foreach( $默詩碼s as $默詩碼 )
 	}
 	
 	// this part does not work properly for 組詩
+	// $data is repeated
 	// 行s need sorting
 	$previous = '';
 	
@@ -164,11 +165,12 @@ foreach( $默詩碼s as $默詩碼 )
 			// both replace and insert
 			//if( $mmdata[ $行 ]
 			/*
-			if( $data == $previous )
+			if( $data == $previous  )
 			{
 				continue;
 			}
 			*/
+			
 			$mmdata[ $行 ] = $mmdata[ $行 ] . $data;
 			$previous = $data;
 		}
