@@ -36,3 +36,5 @@
 {"scope":"達","src_path":"WANGZHU,0049,1,35"}
 {"scope":"0943,63,2,5","src_path":"WANGZHU,0049,1,36"}
 {"scope":"高","src_path":"WANGZHU,0049,1,37"}
+{"scope":"沒","src_path":"WANGZHU,0049,1,38"}
+{"scope":"關","src_path":"WANGZHU,0049,1,39"}
