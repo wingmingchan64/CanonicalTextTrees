@@ -12,3 +12,4 @@
 {"scope":"騎","src_path":"WANGZHU,0085,1,14"}
 {"scope":"回","src_path":"WANGZHU,0085,1,15"}
 {"scope":"奇","src_path":"WANGZHU,0085,1,16"}
+{"scope":"瓮","src_path":"WANGZHU,0085,1,17"}
