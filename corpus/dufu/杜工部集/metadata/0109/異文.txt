@@ -3,3 +3,4 @@
 {"scope":"修","src_path":"WANGZHU,0109,1,5"}
 {"scope":"遲","src_path":"WANGZHU,0109,1,6"}
 {"scope":"回","src_path":"WANGZHU,0109,1,7"}
+{"scope":"纖","src_path":"WANGZHU,0109,1,8"}
