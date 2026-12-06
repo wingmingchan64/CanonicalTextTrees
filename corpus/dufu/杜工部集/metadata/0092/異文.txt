@@ -9,3 +9,4 @@
 {"scope":"修","src_path":"WANGZHU,0092,1,11"}
 {"scope":"收","src_path":"WANGZHU,0092,1,12"}
 {"scope":"柏","src_path":"WANGZHU,0092,1,13"}
+{"scope":"倚","src_path":"WANGZHU,0092,1,14"}
