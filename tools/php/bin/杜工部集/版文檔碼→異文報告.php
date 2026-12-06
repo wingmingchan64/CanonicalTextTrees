@@ -161,7 +161,8 @@ foreach( $默詩碼s as $默詩碼 )
 			}
 			
 			$data .= 提取ctt正文( $src ) . NL;
-			//echo $data, NL;
+			echo "data: ", $data, NL;
+			echo "行:", $行, NL;
 			// both replace and insert
 			//if( $mmdata[ $行 ]
 			/*
