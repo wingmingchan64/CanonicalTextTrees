@@ -9,3 +9,4 @@
 {"scope":"1395,4,28,2,3","src_path":"WANGZHU,0100,1,10"}
 {"scope":"1395,5,35,2,3","src_path":"WANGZHU,0100,1,11"}
 {"scope":"1395,5,36,1,4","src_path":"WANGZHU,0100,1,12"}
+{"scope":"1395,4,28,1,4","src_path":"WANGZHU,0100,1,12"}
