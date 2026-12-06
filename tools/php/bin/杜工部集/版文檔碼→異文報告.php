@@ -1,6 +1,7 @@
 <?php
 /*
 php H:\github\CanonicalTextTrees\tools\php\bin\杜工部集\版文檔碼→異文報告.php
+因本程式爲求簡便，不用正文樹，因此在處理組詩時，會有問題，當組詩來自不同文檔時尤甚。
  */
 require_once( 
 	dirname( __DIR__, 5 ) . DIRECTORY_SEPARATOR .
@@ -161,8 +162,8 @@ foreach( $默詩碼s as $默詩碼 )
 			}
 			
 			$data .= 提取ctt正文( $src ) . NL;
-			echo "data: ", $data, NL;
-			echo "行:", $行, NL;
+			//echo "data: ", $data, NL;
+			//echo "行:", $行, NL;
 			// both replace and insert
 			//if( $mmdata[ $行 ]
 			/*

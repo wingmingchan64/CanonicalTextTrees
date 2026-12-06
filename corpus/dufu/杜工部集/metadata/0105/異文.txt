@@ -8,3 +8,4 @@
 {"scope":"虛","src_path":"WANGZHU,0105,1,10"}
 {"scope":"高","src_path":"WANGZHU,0105,1,11"}
 {"scope":"潛","src_path":"WANGZHU,0105,1,12"}
+{"scope":"知","src_path":"WANGZHU,0105,1,13"}
