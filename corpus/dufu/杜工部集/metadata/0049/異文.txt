@@ -38,3 +38,4 @@
 {"scope":"高","src_path":"WANGZHU,0049,1,37"}
 {"scope":"沒","src_path":"WANGZHU,0049,1,38"}
 {"scope":"關","src_path":"WANGZHU,0049,1,39"}
+{"scope":"蒙","src_path":"WANGZHU,0049,1,40"}
