@@ -6,3 +6,4 @@
 {"scope":"絕","src_path":"WANGZHU,0127,1,8"}
 {"scope":"遊","src_path":"WANGZHU,0127,1,9"}
 {"scope":"虛","src_path":"WANGZHU,0127,1,10"}
+{"scope":"迹","src_path":"WANGZHU,0127,1,11"}
