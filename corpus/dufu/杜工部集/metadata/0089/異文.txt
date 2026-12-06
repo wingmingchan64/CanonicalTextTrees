@@ -8,3 +8,4 @@
 {"scope":"1340,3,28,2,5","src_path":"WANGZHU,0089,1,9","op":"insert"}
 {"scope":"1340,1,5,1,5","src_path":"WANGZHU,0089,1,10"}
 {"scope":"高","src_path":"WANGZHU,0089,1,11"}
+{"scope":"葉","src_path":"WANGZHU,0089,1,11"}
