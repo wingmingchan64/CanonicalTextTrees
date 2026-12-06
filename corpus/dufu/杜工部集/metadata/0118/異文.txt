@@ -4,3 +4,4 @@
 {"scope":"高","src_path":"WANGZHU,0118,1,6"}
 {"scope":"彩","src_path":"WANGZHU,0118,1,7"}
 {"scope":"盜","src_path":"WANGZHU,0118,1,8"}
+{"scope":"衷","src_path":"WANGZHU,0118,1,9"}

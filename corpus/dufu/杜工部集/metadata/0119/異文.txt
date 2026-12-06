@@ -29,3 +29,5 @@
 {"scope":"迴","src_path":"WANGZHU,0119,1,19"}
 {"scope":"收","src_path":"WANGZHU,0119,1,20"}
 {"scope":"卿","src_path":"WANGZHU,0119,1,21"}
+{"scope":"高","src_path":"WANGZHU,0119,1,22"}
+{"scope":"滿","src_path":"WANGZHU,0119,1,22"}
