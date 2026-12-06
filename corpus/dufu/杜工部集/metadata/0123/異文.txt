@@ -1,4 +1,3 @@
-{"scope":"1840,1","src_path":"WANGZHU,0123,0,2","op":"insert"}
 {"scope":"尙","src_path":"WANGZHU,0123,1,4"}
 {"scope":"久","src_path":"WANGZHU,0123,1,5"}
 {"scope":"歌","src_path":"WANGZHU,0123,1,6"}
