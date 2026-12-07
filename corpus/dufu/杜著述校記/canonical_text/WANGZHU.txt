@@ -6,6 +6,7 @@
 - 我用的底本是臺灣國家圖書館藏本 〔國〕
 - 盡量保留〔國〕本的異體字
 - 此文檔記錄的是〔國〕本與其他版本（〔上〕本、〔續〕本等）之間，在異體字範圍之外的文字差異，以及其他相關信息
+- 關於各版本的資料，見 https://github.com/wingmingchan64/CanonicalTextTrees/tree/main/corpus/dufu/%E6%9D%9C%E5%B7%A5%E9%83%A8%E9%9B%86
 
 凡例
 ===
