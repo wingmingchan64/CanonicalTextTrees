@@ -89,8 +89,8 @@ php H:\github\CanonicalTextTrees\tools\php\bin\views\版本文檔碼→文賦.ph
 ## 校對
 
 - 校記：<a href="https://github.com/wingmingchan64/CanonicalTextTrees/blob/main/corpus/dufu/%E6%9D%9C%E8%91%97%E8%BF%B0%E6%A0%A1%E8%A8%98/canonical_text/WANGZHU.txt">WANGZHU.txt</a>
-- 一校：王洙序記、卷三至卷六
-- 二校：卷一、卷二（以臺北國家圖書館藏本、上海圖書館藏宋本對校，差異見校記）
+- 一校：王洙序記、卷四至卷六
+- 二校：卷一至卷三（以臺北國家圖書館藏本、上海圖書館藏宋本對校，差異見校記）
 
 ---
 
