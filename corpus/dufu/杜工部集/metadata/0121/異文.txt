@@ -10,3 +10,4 @@
 {"scope":"昏","src_path":"WANGZHU,0121,1,12"}
 {"scope":"高","src_path":"WANGZHU,0121,1,13"}
 {"scope":"短","src_path":"WANGZHU,0121,1,14","op":"insert"}
+{"scope":"玄","src_path":"WANGZHU,0121,1,15"}
