@@ -15,3 +15,4 @@
 {"scope":"敦","src_path":"WANGZHU,0136,1,16","op":"insert"}
 {"scope":"修","src_path":"WANGZHU,0136,1,17"}
 {"scope":"2052,23,2,2","src_path":"WANGZHU,0136,1,18"}
+{"scope":"蒙","src_path":"WANGZHU,0136,1,19"}

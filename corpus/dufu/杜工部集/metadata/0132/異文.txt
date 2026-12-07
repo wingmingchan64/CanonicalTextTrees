@@ -4,3 +4,4 @@
 {"scope":"卿","src_path":"WANGZHU,0132,1,5"}
 {"scope":"虛","src_path":"WANGZHU,0132,1,6"}
 {"scope":"高","src_path":"WANGZHU,0132,1,7"}
+{"scope":"蒙","src_path":"WANGZHU,0132,1,8"}
