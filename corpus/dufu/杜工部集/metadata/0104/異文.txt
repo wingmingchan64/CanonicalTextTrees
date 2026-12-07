@@ -10,3 +10,4 @@
 {"scope":"寫","src_path":"WANGZHU,0104,1,12"}
 {"scope":"胸","src_path":"WANGZHU,0104,1,13"}
 {"scope":"別","src_path":"WANGZHU,0104,1,14"}
+{"scope":"棘","src_path":"WANGZHU,0104,1,15"}
