@@ -5,3 +5,4 @@
 {"scope":"眾","src_path":"WANGZHU,0018,1,7"}
 {"scope":"賓","src_path":"WANGZHU,0018,1,8"}
 {"scope":"世","src_path":"WANGZHU,0018,1,9"}
+{"scope":"舍","src_path":"WANGZHU,0018,1,10"}
