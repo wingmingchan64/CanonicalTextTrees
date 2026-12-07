@@ -31,3 +31,4 @@
 {"scope":"卿","src_path":"WANGZHU,0119,1,21"}
 {"scope":"高","src_path":"WANGZHU,0119,1,22"}
 {"scope":"滿","src_path":"WANGZHU,0119,1,23"}
+{"scope":"歿","src_path":"WANGZHU,0119,1,24"}
