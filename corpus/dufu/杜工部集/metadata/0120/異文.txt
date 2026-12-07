@@ -11,3 +11,4 @@
 {"scope":"栖","src_path":"WANGZHU,0120,1,14"}
 {"scope":"迹","src_path":"WANGZHU,0120,1,15"}
 {"scope":"慚","src_path":"WANGZHU,0120,1,16"}
+{"scope":"茲","src_path":"WANGZHU,0120,1,17"}

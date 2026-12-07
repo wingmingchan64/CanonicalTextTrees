@@ -11,3 +11,4 @@
 {"scope":"1110,10,1,4","src_path":"WANGZHU,0066,1,12"}
 {"scope":"寄","src_path":"WANGZHU,0066,1,13"}
 {"scope":"高","src_path":"WANGZHU,0066,1,14"}
+{"scope":"茲","src_path":"WANGZHU,0066,1,15"}

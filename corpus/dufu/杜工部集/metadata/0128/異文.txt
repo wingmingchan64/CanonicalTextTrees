@@ -2,3 +2,4 @@
 {"scope":"荊","src_path":"WANGZHU,0128,1,4"}
 {"scope":"胸","src_path":"WANGZHU,0128,1,5"}
 {"scope":"高","src_path":"WANGZHU,0128,1,6"}
+{"scope":"茲","src_path":"WANGZHU,0128,1,7"}

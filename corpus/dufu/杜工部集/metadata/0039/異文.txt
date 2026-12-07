@@ -34,3 +34,4 @@
 {"scope":"宜","src_path":"WANGZHU,0039,1,33"}
 {"scope":"遠","src_path":"WANGZHU,0039,1,34"}
 {"scope":"輒","src_path":"WANGZHU,0039,1,35"}
+{"scope":"茲","src_path":"WANGZHU,0039,1,36"}

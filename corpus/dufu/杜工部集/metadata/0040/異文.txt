@@ -12,3 +12,4 @@
 {"scope":"歌","src_path":"WANGZHU,0040,1,14"}
 {"scope":"高","src_path":"WANGZHU,0040,1,15"}
 {"scope":"雕","src_path":"WANGZHU,0040,1,16"}
+{"scope":"茲","src_path":"WANGZHU,0040,1,17"}
