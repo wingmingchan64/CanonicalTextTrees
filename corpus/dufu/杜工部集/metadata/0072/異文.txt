@@ -8,3 +8,4 @@
 {"scope":"陰","src_path":"WANGZHU,0072,1,10"}
 {"scope":"眾","src_path":"WANGZHU,0072,1,11"}
 {"scope":"遠","src_path":"WANGZHU,0072,1,12"}
+{"scope":"賒","src_path":"WANGZHU,0072,1,13"}

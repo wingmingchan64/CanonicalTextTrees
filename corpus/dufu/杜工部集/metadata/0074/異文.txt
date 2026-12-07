@@ -13,3 +13,4 @@
 {"scope":"奇","src_path":"WANGZHU,0074,1,15"}
 {"scope":"淨","src_path":"WANGZHU,0074,1,16"}
 {"scope":"虛","src_path":"WANGZHU,0074,1,17"}
+{"scope":"賒","src_path":"WANGZHU,0074,1,18"}
