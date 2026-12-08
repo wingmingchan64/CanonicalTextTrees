@@ -1,0 +1,2 @@
+{"scope":"牀","src_path":"WANGZHU,0602,1,4"}
+{"scope":"啼","src_path":"WANGZHU,0602,1,17"}
