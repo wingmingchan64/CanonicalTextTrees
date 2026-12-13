@@ -16,7 +16,7 @@ require_once(
 	 'functions.php' );
 
 	//$path = $target_folder . $file;
-$path = "H:\github\CanonicalTextTrees\corpus\dufu\分門集註杜工部詩" . '\目錄.txt';
+$path = "H:\github\CanonicalTextTrees\corpus\dufu\王狀元集百家注編年杜陵詩史\canonical_text" . '\08.txt';
 
 if(
 	is_file( $path )
