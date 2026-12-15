@@ -129,7 +129,7 @@ file_put_contents(
 		$版本文檔碼_版本詩碼, JSON_UNESCAPED_UNICODE ) );
 
 file_put_contents(
-	$folder . '默認文檔碼_卷文檔碼.json',
+	$folder . '默文檔碼_卷文檔碼.json',
 	json_encode(
 		$默認文檔碼_卷文檔碼, JSON_UNESCAPED_UNICODE ) );
 file_put_contents(
@@ -137,7 +137,7 @@ file_put_contents(
 	json_encode(
 		$默認詩碼_卷詩碼, JSON_UNESCAPED_UNICODE ) );
 file_put_contents(
-	$folder . '卷文檔碼_默認文檔碼.json',
+	$folder . '卷文檔碼_默文檔碼.json',
 	json_encode(
 		$卷文檔碼_默認文檔碼, JSON_UNESCAPED_UNICODE ) );
 file_put_contents(
@@ -145,7 +145,7 @@ file_put_contents(
 	json_encode(
 		$卷文檔碼_卷詩碼, JSON_UNESCAPED_UNICODE ) );
 file_put_contents(
-	$folder . '卷詩碼_默認詩碼.json',
+	$folder . '卷詩碼_默詩碼.json',
 	json_encode(
 		$卷詩碼_默認詩碼, JSON_UNESCAPED_UNICODE ) );
 
