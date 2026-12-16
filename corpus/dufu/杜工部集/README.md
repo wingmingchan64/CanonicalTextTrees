@@ -30,12 +30,13 @@ https://commons.wikimedia.org/wiki/File:NCL-09514_%E6%9D%9C%E5%B7%A5%E9%83%A8%E9
 例：
 
 <pre>
-奉贈韋左丞丈二十二韻 0276,0001,123,10,15
+奉贈韋左丞丈二十二韻 0276,01.01,0001,123,10,15
 </pre>
 
 - 詩題：奉贈韋左丞丈二十二韻
-- 默文檔碼：0276
-- 版文檔碼：0001
+- 默詩碼：0276
+- 卷詩碼：01.01
+- 版詩碼：0001
 - 〔續〕頁碼：123（實體書）
 - 〔國〕頁碼：10（電子書）
 - 〔上〕頁碼：15（電子書）
@@ -81,7 +82,7 @@ php H:\github\CanonicalTextTrees\tools\php\bin\views\版本文檔碼→文賦.ph
 
 - 現階段只能顯示書的一部分
 - 等到所有的文檔都整理好了，就可以用同一個程式，以文檔碼 1 至最後一個文檔碼作數字循環，生成整部《杜工部集》
-- 或以 <a href="https://github.com/wingmingchan64/CanonicalTextTrees/blob/main/corpus/dufu/%E6%9D%9C%E5%B7%A5%E9%83%A8%E9%9B%86/%E5%8D%B7%E7%9B%AE_%E6%96%87%E6%AA%94%E7%A2%BC.json">卷目_文檔碼.json</a> 作控制器，逐卷生成
+- 或以 <a href="https://github.com/wingmingchan64/CanonicalTextTrees/blob/main/corpus/dufu/%E6%9D%9C%E5%B7%A5%E9%83%A8%E9%9B%86/%E5%8D%B7_%E6%96%87%E6%AA%94%E7%A2%BC.json">卷_文檔碼.json</a> 作控制器，逐卷生成
 - 以 PHP 程式生成的 .md 文檔，見 <a href="https://github.com/wingmingchan64/CanonicalTextTrees/tree/main/corpus/dufu/%E6%9D%9C%E5%B7%A5%E9%83%A8%E9%9B%86/views">views</a>
 
 ---
