@@ -100,6 +100,5 @@ for( $i = $start; $i < $end; $i++ )
 	{
 		continue;
 	}
-	
 }
 ?>

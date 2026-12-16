@@ -1,6 +1,6 @@
 <?php
 /*
-php H:\github\CanonicalTextTrees\tools\php\bin\views\版本文檔碼→詩文.php 4
+php H:\github\CanonicalTextTrees\tools\php\bin\views\版本文檔碼→詩文.php 1
 */
 use Dufu\Exceptions\DocumentIDNotFoundException;
 
@@ -12,7 +12,7 @@ require_once(
 	"lib" . DIRECTORY_SEPARATOR .
 	"函式.php" );
 
-$生成md  = true;
+$生成md  = false;
 $卷次 = '四';
 
 $著述碼 = 'WANGZHU';
@@ -23,23 +23,23 @@ $map = json_decode(
 	true );
 /**/
 $卷碼陣列 = json_decode(
-	file_get_contents( $folder . '卷目_文檔碼.json' ),
+	file_get_contents( $folder . '卷_文檔碼.json' ),
 	true );
 [ $start, $end ] = $卷碼陣列[ $卷次 ];
 $multiple_contents = "# 卷${卷次}" . NL . NL;
 /**/
 // a single 版文檔碼
-/*
+
 check_argv( $argv, 2, "必須提供版本文檔碼" );
 $版文檔碼 = fix_doc_id( trim( $argv[ 1 ] ) );
-*/
+
 
 // loop 版文檔碼
-/**/
+/*
 for( $i = $start; $i <= $end; $i++ )
 {
 	$版文檔碼 = fix_doc_id( "$i" );
-/**/	
+*/	
 // common code
 $版詩碼s = $map[ $版文檔碼 ];
 $是組詩 = count( $版詩碼s ) > 1;
@@ -75,7 +75,7 @@ else
 
 foreach( $版詩碼s as $版詩碼 )
 {
-	echo $版詩碼, NL;
+	//echo $版詩碼, NL;
 	$默詩碼  = $版詩碼_默詩碼[ $版詩碼 ];
 	$默文檔碼 = substr( $默詩碼, 0 , 4 );
 		
@@ -109,10 +109,22 @@ foreach( $版詩碼s as $版詩碼 )
 	{
 		foreach( $paths as $path )
 		{
+			
 			$parts = explode( '_', $path );
+			$類別 = $parts[ 2 ];
 			$默路徑 = explode( ',', $parts[ 3 ] );
-			$異文 = 提取ctt正文( $parts[ 4 ] );
-			$op = $parts[ 5 ];
+			
+			if( $類別 == '異體字' )
+			{
+				$異體字 = $parts[ 4 ];
+				$op = '';
+			}
+			elseif( $類別 == '異文' )
+			{
+				$異文 = 提取ctt正文( $parts[ 4 ] );
+				$op = $parts[ 5 ];
+			}
+			
 			$pointer = &$正文樹;
 			$path_exist = true;
 			
@@ -168,7 +180,11 @@ foreach( $版詩碼s as $版詩碼 )
 				continue;
 			}
 
-			if( $op == 'replace' )
+			if( $op == '' )
+			{
+				$pointer = $異體字;
+			}
+			elseif( $op == 'replace' )
 			{
 				//echo "Replacing", NL;
 				$pointer = $異文;
@@ -263,9 +279,9 @@ else
 		'## ' . $詩題contents . NL . NL .
 		$詩文contents . NL . NL;
 }
-/**/
+/*
 } // end for loop
-/**/
+*/
 
 if( $生成md )
 {

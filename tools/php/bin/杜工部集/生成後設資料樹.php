@@ -17,7 +17,7 @@ require_once(
 	'lib' . DIRECTORY_SEPARATOR .
 	 '函式.php' );
 
-$multi = true;
+$multi = false;
 $卷次 = '四';
 
 if( !$multi )
@@ -38,7 +38,7 @@ if( $multi )
 	//echo "multi", NL;
 	
 	$卷碼陣列 = json_decode(
-		file_get_contents( $folder . '卷目_文檔碼.json' ),
+		file_get_contents( $folder . '卷_文檔碼.json' ),
 		true );
 	[ $start, $end ] = $卷碼陣列[ $卷次 ];
 	
@@ -64,6 +64,8 @@ if( $multi )
 }
 else
 {
+	echo "Single file", NL;
+	
 	if( array_key_exists( $版文檔碼, $map ) )
 	{
 		$默文檔碼s = $map[ $版文檔碼 ];

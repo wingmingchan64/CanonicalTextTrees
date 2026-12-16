@@ -33,6 +33,11 @@ $默認詩碼_卷詩碼    = array();
 $卷文檔碼_默認文檔碼 = array();
 $卷文檔碼_卷詩碼 = array();
 $卷詩碼_默認詩碼 = array();
+$卷文檔碼_版本文檔碼 = array();
+$卷詩碼_版本詩碼 = array();
+$版本文檔碼_卷文檔碼 = array();
+$版本詩碼_卷詩碼 = array();
+
 
 $目錄 = array();
 
@@ -53,6 +58,12 @@ foreach( $lines as $line )
 	$默認詩碼_卷詩碼[ $默認詩碼 ] = $卷詩碼;
 	$版本詩碼_默認詩碼[ $版本詩碼 ] = $默認詩碼;
 	$卷詩碼_默認詩碼[ $卷詩碼 ] = $默認詩碼;
+	
+	$卷文檔碼_版本文檔碼[ $卷文檔碼 ] = $版本文檔碼;
+	$卷詩碼_版本詩碼[ $卷詩碼 ] = $版本詩碼;
+	$版本文檔碼_卷文檔碼[ $版本文檔碼 ] = $卷文檔碼;
+	$版本詩碼_卷詩碼[ $版本詩碼 ] = $卷詩碼;
+
 	
 	if( !array_key_exists( $默認文檔碼, $默認文檔碼_版本文檔碼 ) )
 	{
@@ -149,4 +160,20 @@ file_put_contents(
 	json_encode(
 		$卷詩碼_默認詩碼, JSON_UNESCAPED_UNICODE ) );
 
+file_put_contents(
+	$folder . '卷文檔碼_版文檔碼.json',
+	json_encode(
+		$卷文檔碼_版本文檔碼, JSON_UNESCAPED_UNICODE ) );
+file_put_contents(
+	$folder . '卷詩碼_版詩碼.json',
+	json_encode(
+		$卷詩碼_版本詩碼, JSON_UNESCAPED_UNICODE ) );
+file_put_contents(
+	$folder . '版文檔碼_卷文檔碼.json',
+	json_encode(
+		$版本文檔碼_卷文檔碼, JSON_UNESCAPED_UNICODE ) );
+file_put_contents(
+	$folder . '版詩碼_卷詩碼.json',
+	json_encode(
+		$版本詩碼_卷詩碼, JSON_UNESCAPED_UNICODE ) );
 ?>
