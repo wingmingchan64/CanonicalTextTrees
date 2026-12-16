@@ -48,6 +48,7 @@ https://commons.wikimedia.org/wiki/File:NCL-09514_%E6%9D%9C%E5%B7%A5%E9%83%A8%E9
 - 題注
 - 原注
 - 異文
+- 異體字
 - 注釋
 - 夾注
 - 附錄
