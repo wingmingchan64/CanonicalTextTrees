@@ -20,6 +20,7 @@ $卷文檔碼 = fix_doc_id( trim( $argv[ 1 ] ) );
 if( $卷文檔碼 == '' )
 {
 	echo "無卷文檔碼", NL;
+	return;
 }
 	 
 $著述碼 = 'WANGZHU';

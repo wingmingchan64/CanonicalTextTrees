@@ -1,6 +1,6 @@
 <?php
 /*
-php H:\github\CanonicalTextTrees\tools\php\bin\杜工部集\默文檔碼→卷文檔碼.php 0943
+php H:\github\CanonicalTextTrees\tools\php\bin\杜工部集\默詩碼→卷詩碼.php 0943
  */
 
 require_once( 
@@ -16,12 +16,12 @@ require_once(
 	 'functions.php' );
 	 
 check_argv( $argv, 2, 提供默文檔碼 );
-$默文檔碼 = fix_doc_id( trim( $argv[ 1 ] ) );
-$默認詩文檔碼 = 提取數據結構( 默認詩文檔碼 );
+$默詩碼 = trim( $argv[ 1 ] );
+$默認版本詩碼 = 提取數據結構( 默認版本詩碼 );
 
-if( !in_array( $默文檔碼, $默認詩文檔碼 ) )
+if( !in_array( $默詩碼, $默認版本詩碼 ) )
 {
-	echo "頁碼「${默文檔碼}」不存在", NL;
+	echo "默詩碼「${默詩碼}」不存在", NL;
 	return;
 }
 	 
@@ -29,11 +29,11 @@ $著述碼 = 'WANGZHU';
 $folder = dirname( __DIR__, 4 ) . DIRECTORY_SEPARATOR .
 	get_ctt_folder( $著述碼 ) . DIRECTORY_SEPARATOR;
 
-$默文檔碼_卷文檔碼 = json_decode(
+$默詩碼_卷詩碼 = json_decode(
 	file_get_contents( $folder .
-		'默文檔碼_卷文檔碼.json' ), true
+		'默詩碼_卷詩碼.json' ), true
 );
 
-print_r( $默文檔碼_卷文檔碼[ $默文檔碼 ] );
+print_r( $默詩碼_卷詩碼[ $默詩碼 ] );
 
 ?>
