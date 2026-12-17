@@ -1,8 +1,7 @@
 <?php
 /*
-php H:\github\CanonicalTextTrees\tools\php\bin\杜工部集\卷文檔碼→著述內容.php 01.01
+php H:\github\CanonicalTextTrees\tools\php\bin\杜工部集\卷文檔碼→著述內容.php 01.01 true
  */
-
 require_once( 
 	dirname( __DIR__, 5 ) . DIRECTORY_SEPARATOR .
 	'Dufu-Analysis' . DIRECTORY_SEPARATOR .
@@ -56,9 +55,14 @@ $篇名path = $著述碼 . ',' . $版文檔碼 . ',' . '篇名';
 // 詩題異文
 $詩題 = str_replace( '【', '[',
 		str_replace( '】', ']', 提取ctt正文( $篇名path ) ) );
-//echo $篇名path, NL;
-//echo $詩題, NL;
-$詩題contents = $版文檔碼 . ' ' . $詩題;
+
+if( !$含異體字 )
+{
+	$詩題 = 修復文字( $詩題 );
+}
+// echo $篇名path, NL;
+// echo $詩題, NL;
+$詩題contents = $卷文檔碼 . ' ' . $詩題;
 $序言 = '';
 $詩文contents = '';
 $mm_tree_path = $folder . 
@@ -125,7 +129,7 @@ foreach( $版詩碼s as $版詩碼 )
 	{
 		foreach( $paths as $path )
 		{
-			echo $path, NL;
+			//echo $path, NL;
 			$op = '';
 
 			$parts = explode( '_', $path );
@@ -140,6 +144,12 @@ foreach( $版詩碼s as $版詩碼 )
 			else//if( $類別 == '異文' )
 			{
 				$異文 = 提取ctt正文( $parts[ 4 ] );
+				
+				if( !$含異體字 )
+				{
+					$異文 = 修復文字( $異文 );
+				}
+
 				$op = $parts[ 5 ];
 			}
 			
@@ -282,8 +292,7 @@ foreach( $版詩碼s as $版詩碼 )
 	$詩文contents .= $詩文;
 }
 
-print_r( $正文樹 );
-
+//print_r( $正文樹 );
 
 $詩題contents = str_replace( '[[', '[',
 	str_replace( ']]', ']', $詩題contents ) );
