@@ -18,7 +18,7 @@ require_once(
 	 '函式.php' );
 
 $multi = false;
-$卷次 = '四';
+$卷次 = '一';
 
 if( !$multi )
 {

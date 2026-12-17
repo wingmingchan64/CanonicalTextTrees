@@ -71,9 +71,11 @@ if( file_exists( $mm_tree_path ) )
 	$mm_tree = 提取後設資料樹( $著述碼, $版文檔碼 );
 	$paths = array();
 	
+	$類別 = array( '題注','原注','異文','注釋','夾注','附錄' );
+	
 	if( !$含異體字 )
 	{
-		$子樹 = 截取子樹( $著述碼, $版文檔碼, array( '異文' ) );
+		$子樹 = 截取子樹( $著述碼, $版文檔碼, $類別 );
 		記錄後設資料樹路徑( $子樹 );
 	}
 	else
@@ -115,6 +117,7 @@ foreach( $版詩碼s as $版詩碼 )
 		}
 		添加標點符號( $正文樹 );
 	}
+	//print_r( $正文樹 );
 	
 	if( is_null( $mm_tree ) )
 	{} // do nothing
@@ -122,7 +125,9 @@ foreach( $版詩碼s as $版詩碼 )
 	{
 		foreach( $paths as $path )
 		{
-			
+			echo $path, NL;
+			$op = '';
+
 			$parts = explode( '_', $path );
 			$類別 = $parts[ 2 ];
 			$默路徑 = explode( ',', $parts[ 3 ] );
@@ -132,7 +137,7 @@ foreach( $版詩碼s as $版詩碼 )
 				$異體字 = $parts[ 4 ];
 				$op = '';
 			}
-			elseif( $類別 == '異文' )
+			else//if( $類別 == '異文' )
 			{
 				$異文 = 提取ctt正文( $parts[ 4 ] );
 				$op = $parts[ 5 ];
@@ -205,6 +210,7 @@ foreach( $版詩碼s as $版詩碼 )
 			elseif( $op == 'insert' )
 			{
 				//echo "Inserting", NL;
+				//echo "異文:" . $異文, NL;
 				$pointer .= "[${異文}]";
 			}
 			elseif( $op == 'graft' )
@@ -218,11 +224,13 @@ foreach( $版詩碼s as $版詩碼 )
 		} // mm marker
 	}
 	
+	
 	if( array_key_exists( 題注, $正文樹[ $默文檔碼 ] ) )
 	{
 		if( !$題注set )
 		{
 			$題注 = $正文樹[ $默文檔碼 ][ 題注 ];
+			//print_r( $正文樹 );
 			$詩題contents .= "[${題注}]";
 		}
 		$題注set = true;
@@ -240,7 +248,6 @@ foreach( $版詩碼s as $版詩碼 )
 			$詩題contents .= NL . $正文樹[ $默文檔碼 ][ 序言 ];
 		}
 	}
-
 	
 	if( $是組詩 )
 	{
@@ -274,6 +281,9 @@ foreach( $版詩碼s as $版詩碼 )
 
 	$詩文contents .= $詩文;
 }
+
+print_r( $正文樹 );
+
 
 $詩題contents = str_replace( '[[', '[',
 	str_replace( ']]', ']', $詩題contents ) );
