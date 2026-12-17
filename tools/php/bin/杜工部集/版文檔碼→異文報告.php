@@ -18,6 +18,11 @@ require_once(
 check_argv( $argv, 2, "必須提供版本文檔碼" );
 $版文檔碼 = fix_doc_id( trim( $argv[ 1 ] ) );
 
+/*
+for( $i = 2; $i < 674; $i++ )
+{
+$版文檔碼 = fix_doc_id( $i );
+*/
 $著述碼 = 'WANGZHU';
 //$版文檔碼 = '0047';
 $folder = dirname( __DIR__, 4 ) . DIRECTORY_SEPARATOR .
@@ -46,6 +51,7 @@ $mm樹 = 	json_decode(
 			'trees' . DIRECTORY_SEPARATOR .
 			$版文檔碼 . '.json'
 		), true )[ $著述碼 ][ $版文檔碼 ][ '異文' ];
+//		), true )[ $著述碼 ][ $版文檔碼 ][ '異體字' ];
 
 // get default poem_ids
 foreach( $版詩碼s as $版詩碼 )
@@ -58,6 +64,8 @@ $正文樹文件夾 = dirname( __DIR__, 5 ) . DIRECTORY_SEPARATOR .
 	SCHEMAS_JSON_BASE_TEXT_DIR;
 $是版組詩 = count( $版詩碼s ) > 1;
 $mmdata = array();
+
+$content = '';
 
 foreach( $默詩碼s as $默詩碼 )
 {
@@ -141,7 +149,8 @@ foreach( $默詩碼s as $默詩碼 )
 			//echo $src, NL;
 			try
 			{
-				$data = "\t" . 提取路徑字( $正文樹, $parts );
+				$from = 提取路徑字( $正文樹, $parts );
+				$data = "\t" . $from;
 			}
 			catch( Exception $e )
 			{
@@ -161,7 +170,11 @@ foreach( $默詩碼s as $默詩碼 )
 				$data .= '+';
 			}
 			
-			$data .= 提取ctt正文( $src ) . NL;
+			$to = 提取ctt正文( $src );
+			$data .= $to . NL;
+			$content .= "{\"from\":\"${scope}\",\"to\":\"${to}\"}" . NL;
+			$data .= "{\"from\":\"${from}\",\"to\":\"${to}\"}" . NL;
+			
 			//echo "data: ", $data, NL;
 			//echo "行:", $行, NL;
 			// both replace and insert
@@ -186,4 +199,15 @@ foreach( $mmdata as $行 => $data )
 // get poem text, with line number
 // get mm data, grouped under line number
 // display
+
+
+
+file_put_contents(
+	$folder . 'metadata' . DIRECTORY_SEPARATOR .
+	$版文檔碼 . DIRECTORY_SEPARATOR .
+	'異體字.txt', $content 
+);
+/*
+}
+*/
 ?>
