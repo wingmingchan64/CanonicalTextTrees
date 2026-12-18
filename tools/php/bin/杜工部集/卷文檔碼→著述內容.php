@@ -53,7 +53,7 @@ if( !array_key_exists( $卷文檔碼, $卷文檔碼_版文檔碼 ) )
 */
 $start = 1;
 $end = 10;
-$包括異體字 = false;
+$包括異體字 = true;
 
 for( $i = $start; $i < $end; $i++ )
 {
@@ -89,7 +89,7 @@ foreach( $contents as $卷文檔碼 => $詩題_詩文 )
 //echo $md_contents;
 file_put_contents(
 	$folder . 'views' . DIRECTORY_SEPARATOR .
-	'王洙《杜工部集》（不含異體字）.md', $md_contents );
+	'王洙《杜工部集》（包含異體字）.md', $md_contents );
 
 //print_r( $正文樹 );
 
