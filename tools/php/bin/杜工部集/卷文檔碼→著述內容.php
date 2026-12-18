@@ -83,7 +83,7 @@ foreach( $contents as $卷文檔碼 => $詩題_詩文 )
 		) ) );
 		
 	$md_contents .=
-		'<h2>' . $詩題 . '</h2>' . NL . NL . 
+		'<h2>' . $卷文檔碼 . ' ' . $詩題 . '</h2>' . NL . NL . 
 		$詩文 . NL . NL . '---' . NL . NL;
 }
 //echo $md_contents;
