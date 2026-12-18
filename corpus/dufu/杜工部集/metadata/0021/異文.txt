@@ -1,9 +1,1 @@
 {"scope":"穹","src_path":"WANGZHU,0021,1,4"}
-{"scope":"蛇","src_path":"WANGZHU,0021,1,5"}
-{"scope":"撐","src_path":"WANGZHU,0021,1,6"}
-{"scope":"回","src_path":"WANGZHU,0021,1,7"}
-{"scope":"雁","src_path":"WANGZHU,0021,1,8"}
-{"scope":"戶","src_path":"WANGZHU,0021,1,9"}
-{"scope":"瑤","src_path":"WANGZHU,0021,1,10"}
-{"scope":"高","src_path":"WANGZHU,0021,1,11"}
-{"scope":"茲","src_path":"WANGZHU,0021,1,12"}
