@@ -13,17 +13,6 @@ require_once(
 	dirname( __DIR__, 2 ) . DIRECTORY_SEPARATOR .
 	'lib' . DIRECTORY_SEPARATOR .
 	 'functions.php' );
-/*
-//check_argv( $argv, 3, "請提供卷文檔碼、是否包含異體字：" . NL );
-$卷文檔碼 = trim( $argv[ 1 ] );
-$含異體字 = ( trim( $argv[ 2 ] ) === 'true' ? true : false );
-
-if( $卷文檔碼 == '' )
-{
-	echo "無卷文檔碼", NL;
-	return;
-}
-*/
 $著述碼 = 'WANGZHU';
 $folder = dirname( __DIR__, 4 ) . DIRECTORY_SEPARATOR .
 	get_ctt_folder( $著述碼 ) . DIRECTORY_SEPARATOR;
@@ -38,21 +27,8 @@ $版詩碼_默詩碼 = json_decode(
 $paths = array();
 $contents = array();
 
-/*
-$卷文檔碼_版文檔碼 = json_decode(
-	file_get_contents( $folder . '卷文檔碼_版文檔碼.json' ),
-	true );
-*/
-/*
-if( !array_key_exists( $卷文檔碼, $卷文檔碼_版文檔碼 ) )
-{
-	echo "卷文檔碼「${卷文檔碼}」不存在。" . NL;
-	return;
-}
-//$版文檔碼 = $卷文檔碼_版文檔碼[ $卷文檔碼 ];
-*/
 $start = 1;
-$end = 22;
+$end = 31;
 $包括異體字 = true;
 
 for( $i = $start; $i < $end; $i++ )
