@@ -14,7 +14,7 @@ require_once(
 	dirname( __DIR__, 2 ) . DIRECTORY_SEPARATOR .
 	'lib' . DIRECTORY_SEPARATOR .
 	 'functions.php' );
-	 
+
 $著述碼 = 'WANGZHU';
 $folder = dirname( __DIR__, 4 ) . DIRECTORY_SEPARATOR .
 	get_ctt_folder( $著述碼 ) . DIRECTORY_SEPARATOR;
@@ -37,7 +37,6 @@ $卷文檔碼_版本文檔碼 = array();
 $卷詩碼_版本詩碼 = array();
 $版本文檔碼_卷文檔碼 = array();
 $版本詩碼_卷詩碼 = array();
-
 
 $目錄 = array();
 

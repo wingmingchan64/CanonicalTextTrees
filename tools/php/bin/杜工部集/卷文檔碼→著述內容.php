@@ -13,8 +13,8 @@ require_once(
 	dirname( __DIR__, 2 ) . DIRECTORY_SEPARATOR .
 	'lib' . DIRECTORY_SEPARATOR .
 	 'functions.php' );
-	 
-check_argv( $argv, 3, "請提供卷文檔碼、是否包含異體字：" . NL );
+/*
+//check_argv( $argv, 3, "請提供卷文檔碼、是否包含異體字：" . NL );
 $卷文檔碼 = trim( $argv[ 1 ] );
 $含異體字 = ( trim( $argv[ 2 ] ) === 'true' ? true : false );
 
@@ -23,32 +23,65 @@ if( $卷文檔碼 == '' )
 	echo "無卷文檔碼", NL;
 	return;
 }
-	 
+*/
 $著述碼 = 'WANGZHU';
 $folder = dirname( __DIR__, 4 ) . DIRECTORY_SEPARATOR .
 	get_ctt_folder( $著述碼 ) . DIRECTORY_SEPARATOR;
-	
+$版文檔碼_卷文檔碼 = json_decode(
+	file_get_contents( $folder . '版文檔碼_卷文檔碼.json' ),
+	true );
+$版文檔碼_版詩碼 = json_decode(
+	file_get_contents( $folder . '版文檔碼_版詩碼.json' ),
+	true );
+$版詩碼_默詩碼 = json_decode(
+	file_get_contents( $folder . '版詩碼_默詩碼.json' ), true );
+$paths = array();
+$contents = '';
+
+/*
 $卷文檔碼_版文檔碼 = json_decode(
 	file_get_contents( $folder . '卷文檔碼_版文檔碼.json' ),
 	true );
-
+*/
+/*
 if( !array_key_exists( $卷文檔碼, $卷文檔碼_版文檔碼 ) )
 {
 	echo "卷文檔碼「${卷文檔碼}」不存在。" . NL;
 	return;
 }
+//$版文檔碼 = $卷文檔碼_版文檔碼[ $卷文檔碼 ];
+*/
 
-$版文檔碼 = $卷文檔碼_版文檔碼[ $卷文檔碼 ];
-$版文檔碼_版詩碼 = json_decode(
-	file_get_contents( $folder . '版文檔碼_版詩碼.json' ),
-	true );
+for( $i = 1; $i < 2; $i++ )
+{
+	生成杜工部集正文樹( 修復文檔碼( $i ), true );
+	//print_r( 生成杜工部集正文樹( 修復文檔碼( $i ) ) );
+}
 
-// common code
-$版詩碼s = $版文檔碼_版詩碼[ $版文檔碼 ];
-$是組詩 = count( $版詩碼s ) > 1;
-$題注set = false;
-$版詩碼_默詩碼 = json_decode(
-	file_get_contents( $folder . '版詩碼_默詩碼.json' ), true );
+echo $contents;
+
+//print_r( $正文樹 );
+
+
+
+
+function 生成杜工部集正文樹( string $版文檔碼, bool $含異體字 = false ) :
+	array
+{
+	global $著述碼;
+	global $folder;
+	global $版文檔碼_卷文檔碼;
+	global $版文檔碼_版詩碼;
+	global $版詩碼_默詩碼;
+	global $paths;
+	global $contents;
+	
+	$卷文檔碼 = $版文檔碼_卷文檔碼[ $版文檔碼 ];
+	
+	// common code
+	$版詩碼s = $版文檔碼_版詩碼[ $版文檔碼 ];
+	$是組詩 = count( $版詩碼s ) > 1;
+	$題注set = false;
 
 // 版本詩題
 $篇名path = $著述碼 . ',' . $版文檔碼 . ',' . '篇名';
@@ -62,6 +95,8 @@ if( !$含異體字 )
 }
 // echo $篇名path, NL;
 // echo $詩題, NL;
+
+
 $詩題contents = $卷文檔碼 . ' ' . $詩題;
 $序言 = '';
 $詩文contents = '';
@@ -73,7 +108,6 @@ $mm_tree_path = $folder .
 if( file_exists( $mm_tree_path ) )
 {
 	$mm_tree = 提取後設資料樹( $著述碼, $版文檔碼 );
-	$paths = array();
 	
 	$類別 = array( '題注','原注','異文','注釋','夾注','附錄' );
 	
@@ -291,13 +325,13 @@ foreach( $版詩碼s as $版詩碼 )
 
 	$詩文contents .= $詩文;
 }
+	$詩題contents = str_replace( '[[', '[',
+		str_replace( ']]', ']', $詩題contents ) );
+	$詩題contents = str_replace( '【', '[',
+		str_replace( '】', ']', $詩題contents ) );
 
-//print_r( $正文樹 );
-
-$詩題contents = str_replace( '[[', '[',
-	str_replace( ']]', ']', $詩題contents ) );
-$詩題contents = str_replace( '【', '[',
-	str_replace( '】', ']', $詩題contents ) );
-
-echo $詩題contents, NL, NL, $詩文contents;
+	$contents .= $詩題contents . NL . NL . $詩文contents . NL;
+	
+	return $正文樹;
+}
 ?>
