@@ -52,7 +52,7 @@ if( !array_key_exists( $卷文檔碼, $卷文檔碼_版文檔碼 ) )
 //$版文檔碼 = $卷文檔碼_版文檔碼[ $卷文檔碼 ];
 */
 $start = 1;
-$end = 12;
+$end = 21;
 $包括異體字 = true;
 
 for( $i = $start; $i < $end; $i++ )
