@@ -1,6 +1,6 @@
 <?php
 /*
-php H:\github\CanonicalTextTrees\tools\php\bin\杜工部集\卷文檔碼→著述內容.php 01.01 true
+php H:\github\CanonicalTextTrees\tools\php\bin\杜工部集\卷文檔碼→著述內容.php
  */
 require_once( 
 	dirname( __DIR__, 5 ) . DIRECTORY_SEPARATOR .
@@ -36,7 +36,7 @@ $版文檔碼_版詩碼 = json_decode(
 $版詩碼_默詩碼 = json_decode(
 	file_get_contents( $folder . '版詩碼_默詩碼.json' ), true );
 $paths = array();
-$contents = '';
+$contents = array();
 
 /*
 $卷文檔碼_版文檔碼 = json_decode(
@@ -51,14 +51,45 @@ if( !array_key_exists( $卷文檔碼, $卷文檔碼_版文檔碼 ) )
 }
 //$版文檔碼 = $卷文檔碼_版文檔碼[ $卷文檔碼 ];
 */
+$start = 1;
+$end = 10;
+$包括異體字 = false;
 
-for( $i = 1; $i < 2; $i++ )
+for( $i = $start; $i < $end; $i++ )
 {
-	生成杜工部集正文樹( 修復文檔碼( $i ), true );
-	//print_r( 生成杜工部集正文樹( 修復文檔碼( $i ) ) );
+	$版文檔碼 = 修復文檔碼( $i );
+	$正文樹 = 生成杜工部集正文樹( $版文檔碼, $包括異體字 );
+	file_put_contents(
+		$folder . 'base_text' . DIRECTORY_SEPARATOR .
+		$版文檔碼 . '.json',
+		json_encode(
+			$正文樹,
+			JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT ) );
 }
 
-echo $contents;
+$md_contents = '';
+
+foreach( $contents as $卷文檔碼 => $詩題_詩文 )
+{
+	$詩題 = str_replace( ']', ']</sub>',
+		str_replace( '[', '<sub>[',
+			str_replace( '】', ']',
+				str_replace( '【', '[', $詩題_詩文[ 詩題 ] ) 
+		) ) );
+	$詩文 = 	str_replace( ']', ']</sub>',
+		str_replace( '[', '<sub>[',
+			str_replace( '】', ']',
+				str_replace( '【', '[', $詩題_詩文[ 詩文 ] ) 
+		) ) );
+		
+	$md_contents .=
+		'<h2>' . $詩題 . '</h2>' . NL . NL . 
+		$詩文 . NL . NL . '---' . NL . NL;
+}
+//echo $md_contents;
+file_put_contents(
+	$folder . 'views' . DIRECTORY_SEPARATOR .
+	'王洙《杜工部集》（不含異體字）.md', $md_contents );
 
 //print_r( $正文樹 );
 
@@ -97,7 +128,7 @@ if( !$含異體字 )
 // echo $詩題, NL;
 
 
-$詩題contents = $卷文檔碼 . ' ' . $詩題;
+$詩題contents = $詩題;
 $序言 = '';
 $詩文contents = '';
 $mm_tree_path = $folder . 
@@ -330,7 +361,9 @@ foreach( $版詩碼s as $版詩碼 )
 	$詩題contents = str_replace( '【', '[',
 		str_replace( '】', ']', $詩題contents ) );
 
-	$contents .= $詩題contents . NL . NL . $詩文contents . NL;
+	$contents[ $卷文檔碼 ] = array();
+	$contents[ $卷文檔碼 ][ 詩題 ] = $詩題contents;
+	$contents[ $卷文檔碼 ][ 詩文 ] = trim( $詩文contents );
 	
 	return $正文樹;
 }
