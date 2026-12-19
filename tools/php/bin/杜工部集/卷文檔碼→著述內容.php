@@ -28,7 +28,7 @@ $paths = array();
 $contents = array();
 
 $start = 1;
-$end = 31;
+$end = 47;
 $包括異體字 = true;
 
 for( $i = $start; $i < $end; $i++ )
