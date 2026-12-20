@@ -1,3 +1,3 @@
-{"scope":"繫","src_path":"WANGZHU,0031,1,3"}
-{"scope":"繫","src_path":"WANGZHU,0031,1,4","op":"insert"}
+{"scope":"0576,3,2,2","src_path":"WANGZHU,0031,1,3"}
+{"scope":"0576,3,2,2","src_path":"WANGZHU,0031,1,4","op":"insert"}
 {"scope":"垂","src_path":"WANGZHU,0031,1,5"}
