@@ -12,10 +12,10 @@
             },
             "異文": {
                 "0409,5,2,7": {
-                    "WANGZHU,0017,1,3": "insert"
+                    "WANGZHU,0017,1,4": "insert"
                 },
                 "0409,6,1,6": {
-                    "WANGZHU,0017,1,4": "replace"
+                    "WANGZHU,0017,1,5": "replace"
                 }
             }
         }
