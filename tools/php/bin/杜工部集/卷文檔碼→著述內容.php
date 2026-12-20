@@ -29,7 +29,16 @@ $contents = array();
 
 $start = 1;
 $end = 47;
-$包括異體字 = true;
+$包括異體字 = false;
+
+if( $包括異體字 )
+{
+	$文檔名 = '王洙《杜工部集》（包含異體字）';
+}
+else
+{
+	$文檔名 = '王洙《杜工部集》（不含異體字）';
+}
 
 for( $i = $start; $i < $end; $i++ )
 {
@@ -43,7 +52,7 @@ for( $i = $start; $i < $end; $i++ )
 			JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT ) );
 }
 
-$md_contents = '<h1>王洙《杜工部集》（包含異體字）</h1>' . NL . NL;
+$md_contents = "<h1>${文檔名}</h1>" . NL . NL;
 
 foreach( $contents as $卷文檔碼 => $詩題_詩文 )
 {
@@ -65,7 +74,7 @@ foreach( $contents as $卷文檔碼 => $詩題_詩文 )
 //echo $md_contents;
 file_put_contents(
 	$folder . 'views' . DIRECTORY_SEPARATOR .
-	'王洙《杜工部集》（包含異體字）.md', $md_contents );
+	$文檔名 . '.md', $md_contents );
 
 //print_r( $正文樹 );
 
