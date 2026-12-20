@@ -1,4 +1,4 @@
 {"scope":"夾","src_path":"WANGZHU,0028,1,4"}
-{"scope":"詄","src_path":"WANGZHU,0028,1,6"}
+{"scope":"詄","src_path":"WANGZHU,0028,1,5"}
 {"scope":"罰","src_path":"WANGZHU,0028,1,6","op":"insert"}
 {"scope":"0214,11,1,3","src_path":"WANGZHU,0028,1,7"}
