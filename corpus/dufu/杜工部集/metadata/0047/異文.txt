@@ -1,13 +1,2 @@
-{"scope":"絕","src_path":"WANGZHU,0047,1,4"}
-{"scope":"久","src_path":"WANGZHU,0047,1,5"}
-{"scope":"卽","src_path":"WANGZHU,0047,1,6"}
-{"scope":"雞","src_path":"WANGZHU,0047,1,7"}
-{"scope":"回","src_path":"WANGZHU,0047,1,8"}
-{"scope":"沉","src_path":"WANGZHU,0047,1,9"}
-{"scope":"關","src_path":"WANGZHU,0047,1,10"}
-{"scope":"還","src_path":"WANGZHU,0047,1,11"}
-{"scope":"戶","src_path":"WANGZHU,0047,1,12"}
-{"scope":"0841,9,1,1","src_path":"WANGZHU,0047,1,13"}
-{"scope":"0841,15,1,2","src_path":"WANGZHU,0047,1,13"}
-{"scope":"受","src_path":"WANGZHU,0047,1,14"}
-{"scope":"耽","src_path":"WANGZHU,0047,1,15"}
+{"scope":"沉","src_path":"WANGZHU,0047,1,4"}
+{"scope":"受","src_path":"WANGZHU,0047,1,5"}

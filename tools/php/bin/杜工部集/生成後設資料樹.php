@@ -18,7 +18,10 @@ require_once(
 	 '函式.php' );
 
 $multi = true;
-$卷次 = '一';
+//$卷次 = '一';
+$start = 1;
+$end = 48;
+
 
 if( !$multi )
 {
@@ -40,7 +43,7 @@ if( $multi )
 	$卷碼陣列 = json_decode(
 		file_get_contents( $folder . '卷_文檔碼.json' ),
 		true );
-	[ $start, $end ] = $卷碼陣列[ $卷次 ];
+	//[ $start, $end ] = $卷碼陣列[ $卷次 ];
 	
 	for( $i = $start; $i <= $end; $i++ )
 	{
