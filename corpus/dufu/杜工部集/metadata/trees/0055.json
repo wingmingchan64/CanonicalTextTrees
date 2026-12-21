@@ -14,10 +14,10 @@
             },
             "異文": {
                 "1280,8,2,3": {
-                    "WANGZHU,0055,1,5": "insert"
+                    "WANGZHU,0055,1,4": "insert"
                 },
                 "1280,13,1,2": {
-                    "WANGZHU,0055,1,7": "replace"
+                    "WANGZHU,0055,1,5": "replace"
                 }
             },
             "注釋": {

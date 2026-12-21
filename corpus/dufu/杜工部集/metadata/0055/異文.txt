@@ -1,2 +1,2 @@
-{"scope":"猶","src_path":"WANGZHU,0055,1,5","op":"insert"}
-{"scope":"糧","src_path":"WANGZHU,0055,1,7"}
+{"scope":"猶","src_path":"WANGZHU,0055,1,4","op":"insert"}
+{"scope":"糧","src_path":"WANGZHU,0055,1,5"}

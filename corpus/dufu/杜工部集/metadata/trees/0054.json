@@ -30,13 +30,13 @@
             },
             "異文": {
                 "0934,1,6,2,2": {
-                    "WANGZHU,0054,1,5": "insert"
+                    "WANGZHU,0054,1,4": "insert"
                 },
                 "0934,2,18,1,4": {
-                    "WANGZHU,0054,1,13": "insert"
+                    "WANGZHU,0054,1,5": "insert"
                 },
                 "0934,3,24,2,3": {
-                    "WANGZHU,0054,1,17": "replace"
+                    "WANGZHU,0054,1,6": "replace"
                 }
             }
         }
