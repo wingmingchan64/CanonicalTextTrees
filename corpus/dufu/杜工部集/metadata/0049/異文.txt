@@ -7,4 +7,3 @@
 {"scope":"紇","src_path":"WANGZHU,0049,1,8","op":"insert"}
 {"scope":"0943,58,2,3","src_path":"WANGZHU,0049,1,9"}
 {"scope":"惚","src_path":"WANGZHU,0049,1,10"}
-{"scope":"還","src_path":"WANGZHU,0049,1,32"}
