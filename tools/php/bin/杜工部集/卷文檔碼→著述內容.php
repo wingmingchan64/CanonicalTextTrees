@@ -29,7 +29,7 @@ $contents = array();
 
 $start = 1;
 $end   = 88;
-$包括異體字 = true;
+$包括異體字 = false;
 
 if( $包括異體字 )
 {
