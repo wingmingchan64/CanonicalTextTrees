@@ -29,7 +29,7 @@ $contents = array();
 
 $start = 1;
 $end   = 88;
-$包括異體字 = false;
+$包括異體字 = true;
 
 if( $包括異體字 )
 {
@@ -40,16 +40,21 @@ else
 	$文檔名 = '王洙《杜工部集》（不含異體字）';
 }
 
-for( $i = $start; $i < $end; $i++ )
+// store trees only without 異體字
+if( !$包括異體字 )
 {
-	$版文檔碼 = 修復文檔碼( $i );
-	$正文樹 = 生成杜工部集正文樹( $版文檔碼, $包括異體字 );
-	file_put_contents(
-		$folder . 'base_text' . DIRECTORY_SEPARATOR .
-		$版文檔碼 . '.json',
-		json_encode(
-			$正文樹,
-			JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT ) );
+	for( $i = $start; $i < $end; $i++ )
+	{
+		$版文檔碼 = 修復文檔碼( $i );
+		$正文樹 = 生成杜工部集正文樹( $版文檔碼, $包括異體字 );
+	
+		file_put_contents(
+			$folder . 'base_text' . DIRECTORY_SEPARATOR .
+			$版文檔碼 . '.json',
+			json_encode(
+				$正文樹,
+				JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT ) );
+	}
 }
 
 $md_contents = "<h1>${文檔名}</h1>" . NL . NL;
