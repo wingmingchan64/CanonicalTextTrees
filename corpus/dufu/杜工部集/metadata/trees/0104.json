@@ -14,13 +14,13 @@
             },
             "異文": {
                 "1694,9,2,2": {
-                    "WANGZHU,0104,1,5": "replace"
+                    "WANGZHU,0104,1,3": "replace"
                 },
                 "1694,10,2,5": {
-                    "WANGZHU,0104,1,8": "insert"
+                    "WANGZHU,0104,1,4": "insert"
                 },
                 "1694,12,1,2": {
-                    "WANGZHU,0104,1,9": "insert"
+                    "WANGZHU,0104,1,5": "insert"
                 }
             }
         }
