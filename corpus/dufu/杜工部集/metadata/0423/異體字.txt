@@ -1,1 +1,7 @@
-{"from":"","to":""}
+{"from":"居","op":"insert","to":"一云。得非羣盗起。難作九重居"}
+{"from":"懷","op":"insert","to":"一作慙"}
+{"from":"灑","op":"insert","to":"一作灑涕"}
+{"from":"宮","to":"宫"}
+{"from":"歸","op":"insert","to":"一作福"}
+{"from":"高","to":"髙"}
+{"from":"頻","op":"insert","to":"一作同"}

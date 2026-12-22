@@ -1,1 +1,8 @@
-{"from":"","to":""}
+{"from":"守","op":"insert","to":"一云與"}
+{"from":"處","op":"insert","to":"一云墮水"}
+{"from":"風","to":"甲"}
+{"from":"風","op":"insert","to":"一云風"}
+{"from":"搖","to":"摇"}
+{"from":"亦","op":"insert","to":"一作只"}
+{"from":"歲","to":"歳"}
+{"from":"跎","to":"𧿶"}

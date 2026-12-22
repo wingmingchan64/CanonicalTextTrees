@@ -1,1 +1,6 @@
-{"from":"","to":""}
+{"from":"近","op":"insert","to":"一云止"}
+{"from":"安","op":"insert","to":"一云夕烽明照灼。了了報平安"}
+{"from":"光","op":"insert","to":"一云聲"}
+{"from":"落","op":"insert","to":"一云數"}
+{"from":"難","op":"insert","to":"一云熖銷仍再滅。煙迥不勝寒"}
+{"from":"看","op":"insert","to":"一云恐照蓬萊殿。城中幾道看"}

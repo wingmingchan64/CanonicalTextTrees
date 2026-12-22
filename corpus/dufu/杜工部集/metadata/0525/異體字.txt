@@ -1,1 +1,5 @@
-{"from":"","to":""}
+{"from":"笑","op":"insert","to":"一云。老被樊籠役"}
+{"from":"吾","op":"insert","to":"一作君"}
+{"from":"江","op":"insert","to":"一云滄浪"}
+{"from":"高","to":"髙"}
+{"from":"回","to":"迴"}

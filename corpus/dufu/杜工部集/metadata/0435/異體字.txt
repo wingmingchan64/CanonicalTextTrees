@@ -1,1 +1,6 @@
-{"from":"","to":""}
+{"from":"亭","to":"𠅘"}
+{"from":"年","op":"insert","to":"一作天"}
+{"from":"脂","op":"insert","to":"一作支"}
+{"from":"深","op":"insert","to":"一作經"}
+{"from":"詔","op":"insert","to":"一作重"}
+{"from":"暫","op":"insert","to":"一作爛"}

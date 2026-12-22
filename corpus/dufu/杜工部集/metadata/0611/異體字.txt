@@ -1,1 +1,5 @@
-{"from":"","to":""}
+{"from":"宮","to":"宫"}
+{"from":"期","op":"insert","to":"一云。元戎欲動野人知"}
+{"from":"洗","to":"先"}
+{"from":"洗","op":"insert","to":"一云洗"}
+{"from":"嘶","op":"insert","to":"一云鳥啼"}

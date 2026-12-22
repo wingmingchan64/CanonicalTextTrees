@@ -1,1 +1,8 @@
-{"from":"","to":""}
+{"from":"年","op":"insert","to":"一云峯"}
+{"from":"褊","to":"𥚹"}
+{"from":"含","to":"合"}
+{"from":"栖","to":"棲"}
+{"from":"徑","to":"逕"}
+{"from":"徑","op":"insert","to":"一云逕没"}
+{"from":"待","to":"走"}
+{"from":"待","op":"insert","to":"一作待"}

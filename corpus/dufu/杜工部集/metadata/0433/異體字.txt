@@ -1,1 +1,13 @@
-{"from":"","to":""}
+{"from":"卻","to":"却"}
+{"from":"厭","to":"猒"}
+{"from":"堂","op":"insert","to":"川作棠"}
+{"from":"苑","to":"花"}
+{"from":"苑","op":"insert","to":"一作苑"}
+{"from":"高","to":"髙"}
+{"from":"冢","to":"塚"}
+{"from":"臥","to":"卧"}
+{"from":"用","op":"insert","to":"晉作事"}
+{"from":"名","op":"insert","to":"一作榮"}
+{"from":"迴","to":"廻"}
+{"from":"見","op":"insert","to":"一作舞"}
+{"from":"1045,14,2,5","op":"insert","to":"一云緩緩"}

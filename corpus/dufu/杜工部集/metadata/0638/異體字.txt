@@ -1,1 +1,16 @@
-{"from":"","to":""}
+{"from":"卻","to":"WANGZHU,0638,1,3"}
+{"from":"迹","to":"WANGZHU,0638,1,4"}
+{"from":"但","to":"WANGZHU,0638,1,5","op":"insert"}
+{"from":"鼙","to":"WANGZHU,0638,1,6"}
+{"from":"燕","to":"WANGZHU,0638,1,7"}
+{"from":"2755,2,12,2,2","to":"WANGZHU,0638,1,8"}
+{"from":"移","to":"WANGZHU,0638,1,9","op":"insert"}
+{"from":"柳","to":"WANGZHU,0638,1,10"}
+{"from":"更","to":"WANGZHU,0638,1,11","op":"insert"}
+{"from":"厭","to":"WANGZHU,0638,1,12"}
+{"from":"荊","to":"WANGZHU,0638,1,13"}
+{"from":"","to":"WANGZHU,0638,1,14"}
+{"from":"","to":"WANGZHU,0638,1,15"}
+{"from":"","to":"WANGZHU,0638,1,16"}
+{"from":"","to":"WANGZHU,0638,1,17"}
+{"from":"","to":"WANGZHU,0638,1,18"}

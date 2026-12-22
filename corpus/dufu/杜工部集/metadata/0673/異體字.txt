@@ -1,1 +1,5 @@
-{"from":"","to":""}
+{"from":"亭","to":"WANGZHU,0673,1,3"}
+{"from":"高","to":"WANGZHU,0673,1,4"}
+{"from":"薊","to":"WANGZHU,0673,1,5"}
+{"from":"荊","to":"WANGZHU,0673,1,6"}
+{"from":"歌","to":"WANGZHU,0673,1,7"}

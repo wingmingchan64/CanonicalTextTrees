@@ -3,14 +3,3 @@
 {"scope":"覺","src_path":"WANGZHU,0516,1,5","op":"insert"}
 {"scope":"往","src_path":"WANGZHU,0516,1,6"}
 {"scope":"疏","src_path":"WANGZHU,0516,1,7"}
-{"scope":"","src_path":"WANGZHU,0516,1,8"}
-{"scope":"","src_path":"WANGZHU,0516,1,9"}
-{"scope":"","src_path":"WANGZHU,0516,1,10"}
-{"scope":"","src_path":"WANGZHU,0516,1,11"}
-{"scope":"","src_path":"WANGZHU,0516,1,12"}
-{"scope":"","src_path":"WANGZHU,0516,1,13"}
-{"scope":"","src_path":"WANGZHU,0516,1,14"}
-{"scope":"","src_path":"WANGZHU,0516,1,15"}
-{"scope":"","src_path":"WANGZHU,0516,1,16"}
-{"scope":"","src_path":"WANGZHU,0516,1,17"}
-{"scope":"","src_path":"WANGZHU,0516,1,18"}

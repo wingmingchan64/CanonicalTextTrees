@@ -1,1 +1,10 @@
-{"from":"","to":""}
+{"from":"四","op":"insert","to":"一云西"}
+{"from":"絕","to":"絶"}
+{"from":"還","to":"𮟃"}
+{"from":"獻","op":"insert","to":"一云就"}
+{"from":"飢","op":"insert","to":"一云秋"}
+{"from":"久","to":"乆"}
+{"from":"始","op":"insert","to":"一云使"}
+{"from":"奇","to":"竒"}
+{"from":"眾","to":"衆"}
+{"from":"樂","op":"insert","to":"一云觀樂"}

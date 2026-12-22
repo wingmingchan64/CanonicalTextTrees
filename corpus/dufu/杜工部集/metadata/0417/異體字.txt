@@ -1,1 +1,13 @@
-{"from":"","to":""}
+{"from":"卻","to":"却"}
+{"from":"回","to":"迴"}
+{"from":"當","op":"insert","to":"一作看"}
+{"from":"霧","op":"insert","to":"一作茂"}
+{"from":"連","to":"蓮"}
+{"from":"山","to":"峯"}
+{"from":"山","op":"insert","to":"一作連山"}
+{"from":"淒","to":"凄"}
+{"from":"涼","to":"凉"}
+{"from":"還","to":"𮟃"}
+{"from":"睹","to":"覩"}
+{"from":"霑","to":"沾"}
+{"from":"官","op":"insert","to":"一云門"}

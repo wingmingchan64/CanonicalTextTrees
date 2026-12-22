@@ -1,1 +1,9 @@
-{"from":"","to":""}
+{"from":"虜","op":"insert","to":"一作𮪍"}
+{"from":"失","op":"insert","to":"一作濕"}
+{"from":"高","to":"髙"}
+{"from":"尙","to":"尚"}
+{"from":"0972,12,1,2","op":"insert","to":"一作旌"}
+{"from":"想","op":"insert","to":"一作思"}
+{"from":"絕","to":"絶"}
+{"from":"騎","to":"𮪍"}
+{"from":"劍","to":"劒"}

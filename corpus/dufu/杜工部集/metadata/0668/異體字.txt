@@ -1,1 +1,5 @@
-{"from":"","to":""}
+{"from":"北","to":"WANGZHU,0668,1,3","op":"insert"}
+{"from":"滿","to":"WANGZHU,0668,1,4"}
+{"from":"臣","to":"WANGZHU,0668,1,5","op":"insert"}
+{"from":"喩","to":"WANGZHU,0668,1,6"}
+{"from":"官","to":"WANGZHU,0668,1,7","op":"insert"}

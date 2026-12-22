@@ -1,1 +1,7 @@
-{"from":"","to":""}
+{"from":"粟","op":"insert","to":"一作栗"}
+{"from":"賓","to":"賔"}
+{"from":"客","op":"insert","to":"一云門户"}
+{"from":"纔","op":"insert","to":"一云池雖"}
+{"from":"深","to":"𭰹"}
+{"from":"航","op":"insert","to":"魯直作艇。航。方舟也"}
+{"from":"門","op":"insert","to":"一作籬南"}

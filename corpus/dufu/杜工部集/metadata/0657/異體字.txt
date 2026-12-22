@@ -1,1 +1,2 @@
-{"from":"","to":""}
+{"from":"鬢","to":"WANGZHU,0657,1,3"}
+{"from":"去","to":"WANGZHU,0657,1,4","op":"insert"}

@@ -1,1 +1,8 @@
-{"from":"","to":""}
+{"from":"曉","to":"晚"}
+{"from":"曉","op":"insert","to":"一作曉"}
+{"from":"燕","to":"鷰"}
+{"from":"深","to":"𭰹"}
+{"from":"綺","to":"𦂶"}
+{"from":"辭","op":"insert","to":"一作投"}
+{"from":"尊","to":"樽"}
+{"from":"朝","op":"insert","to":"一作宵"}

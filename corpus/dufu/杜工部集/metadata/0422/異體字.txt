@@ -1,1 +1,4 @@
-{"from":"","to":""}
+{"from":"綠","to":"緑"}
+{"from":"綠","op":"insert","to":"一作色"}
+{"from":"苦","to":"共"}
+{"from":"苦","op":"insert","to":"一作苦"}

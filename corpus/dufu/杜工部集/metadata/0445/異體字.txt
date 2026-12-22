@@ -1,1 +1,9 @@
-{"from":"","to":""}
+{"from":"闊","op":"insert","to":"一作僻"}
+{"from":"後","op":"insert","to":"一作繾綣"}
+{"from":"深","op":"insert","to":"一作飄颻"}
+{"from":"亭","to":"𠅘"}
+{"from":"陷","to":"䧟"}
+{"from":"懷","op":"insert","to":"一作常"}
+{"from":"歲","to":"歳"}
+{"from":"然","op":"insert","to":"一作一朝"}
+{"from":"絕","to":"絶"}

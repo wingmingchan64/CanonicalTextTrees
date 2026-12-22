@@ -1,1 +1,9 @@
-{"from":"","to":""}
+{"from":"內","to":"WANGZHU,0645,1,4"}
+{"from":"內","to":"WANGZHU,0645,1,5","op":"insert"}
+{"from":"倚","to":"WANGZHU,0645,1,6"}
+{"from":"卽","to":"WANGZHU,0645,1,7"}
+{"from":"船","to":"WANGZHU,0645,1,8"}
+{"from":"狎","to":"WANGZHU,0645,1,9","op":"insert"}
+{"from":"雁","to":"WANGZHU,0645,1,10"}
+{"from":"雁","to":"WANGZHU,0645,1,11","op":"insert"}
+{"from":"青","to":"WANGZHU,0645,1,12","op":"insert"}

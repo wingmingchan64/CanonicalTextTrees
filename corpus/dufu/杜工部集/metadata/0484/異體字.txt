@@ -1,1 +1,6 @@
-{"from":"","to":""}
+{"from":"尙","to":"尚"}
+{"from":"征","op":"insert","to":"一云戰"}
+{"from":"總","to":"𦁕"}
+{"from":"聰","to":"𦖟"}
+{"from":"春","op":"insert","to":"一作秋"}
+{"from":"草","op":"insert","to":"一云吹"}

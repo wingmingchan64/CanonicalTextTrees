@@ -1,1 +1,7 @@
-{"from":"","to":""}
+{"from":"騎","to":"WANGZHU,0654,1,3"}
+{"from":"滿","to":"WANGZHU,0654,1,4"}
+{"from":"船","to":"WANGZHU,0654,1,5"}
+{"from":"並","to":"WANGZHU,0654,1,6"}
+{"from":"壺","to":"WANGZHU,0654,1,7"}
+{"from":"豔","to":"WANGZHU,0654,1,8"}
+{"from":"鬢","to":"WANGZHU,0654,1,9"}

@@ -1,1 +1,11 @@
-{"from":"","to":""}
+{"from":"上","op":"insert","to":"一云𮪍馬"}
+{"from":"白","to":"薄"}
+{"from":"面","to":"媚"}
+{"from":"面","op":"insert","to":"一云白面"}
+{"from":"階","to":"堦"}
+{"from":"坐","op":"insert","to":"一作踏"}
+{"from":"粗","to":"麤"}
+{"from":"甚","op":"insert","to":"一云麤踈甚"}
+{"from":"甁","to":"瓶"}
+{"from":"嘗","to":"甞"}
+{"from":"嘗","op":"insert","to":"一云酒未甞"}

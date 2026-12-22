@@ -1,1 +1,8 @@
-{"from":"","to":""}
+{"from":"春","op":"insert","to":"一云宫"}
+{"from":"落","op":"insert","to":"一云欲共梨花語"}
+{"from":"時","op":"insert","to":"一作仍"}
+{"from":"久","to":"乆"}
+{"from":"棄","to":"弃"}
+{"from":"世","to":"丗"}
+{"from":"吏","op":"insert","to":"一作含"}
+{"from":"遠","to":"逺"}

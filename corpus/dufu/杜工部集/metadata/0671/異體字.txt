@@ -1,1 +1,5 @@
-{"from":"","to":""}
+{"from":"照","to":"WANGZHU,0671,1,3","op":"insert"}
+{"from":"杯","to":"WANGZHU,0671,1,4"}
+{"from":"並","to":"WANGZHU,0671,1,5"}
+{"from":"首","to":"WANGZHU,0671,1,6","op":"insert"}
+{"from":"裏","to":"WANGZHU,0671,1,7"}

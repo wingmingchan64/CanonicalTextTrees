@@ -1,1 +1,2 @@
-{"from":"","to":""}
+{"from":"喪","op":"insert","to":"一作衰"}
+{"from":"有","op":"insert","to":"一云更作"}

@@ -1,1 +1,5 @@
-{"from":"","to":""}
+{"from":"腰","to":"WANGZHU,0659,1,3"}
+{"from":"迥","to":"WANGZHU,0659,1,4"}
+{"from":"春","to":"WANGZHU,0659,1,5","op":"insert"}
+{"from":"鳧","to":"WANGZHU,0659,1,6"}
+{"from":"昏","to":"WANGZHU,0659,1,7"}

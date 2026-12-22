@@ -1,1 +1,6 @@
-{"from":"","to":""}
+{"from":"杯","to":"盃"}
+{"from":"握","op":"insert","to":"宋景文作禿"}
+{"from":"寸","op":"insert","to":"晉作片"}
+{"from":"連","op":"insert","to":"一作醉留"}
+{"from":"舞","op":"insert","to":"一作席"}
+{"from":"徊","op":"insert","to":"一云。醉連春苑夜。舞淚落徘徊"}

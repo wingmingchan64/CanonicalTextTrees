@@ -1,1 +1,6 @@
-{"from":"","to":""}
+{"from":"胡","op":"insert","to":"一作𮪍"}
+{"from":"繁","op":"insert","to":"一云煩"}
+{"from":"應","op":"insert","to":"一作猶"}
+{"from":"侍","to":"得"}
+{"from":"侍","op":"insert","to":"一作侍"}
+{"from":"豈","op":"insert","to":"一作逺"}

@@ -20,7 +20,7 @@ $folder = dirname( __DIR__, 4 ) . DIRECTORY_SEPARATOR .
 	get_ctt_folder( $著述碼 ) . DIRECTORY_SEPARATOR .
 	'metadata' . DIRECTORY_SEPARATOR;
 
-for( $i = 1; $i < 1127; $i++ )
+for( $i = 104; $i < 1127; $i++ )
 {
 	$文件夾名 = $folder . fix_doc_id( $i );
 	

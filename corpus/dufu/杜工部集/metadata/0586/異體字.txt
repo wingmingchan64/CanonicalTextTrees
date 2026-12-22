@@ -1,1 +1,6 @@
-{"from":"","to":""}
+{"from":"長","op":"insert","to":"一云養"}
+{"from":"注","op":"insert","to":"一作玉"}
+{"from":"臥","to":"卧"}
+{"from":"雛","to":"鶵"}
+{"from":"已","op":"insert","to":"一作也"}
+{"from":"宜","to":"冝"}

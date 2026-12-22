@@ -1,1 +1,3 @@
-{"from":"","to":""}
+{"from":"轉","op":"insert","to":"一云卷"}
+{"from":"蕭","op":"insert","to":"一云相"}
+{"from":"疏","to":"踈"}

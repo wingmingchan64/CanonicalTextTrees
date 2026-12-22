@@ -1,1 +1,4 @@
-{"from":"","to":""}
+{"from":"時","op":"insert","to":"一云詩"}
+{"from":"人","op":"insert","to":"荆作身"}
+{"from":"鄕","to":"郷"}
+{"from":"尙","to":"尚"}

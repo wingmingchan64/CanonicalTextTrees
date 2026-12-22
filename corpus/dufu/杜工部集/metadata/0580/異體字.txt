@@ -1,1 +1,5 @@
-{"from":"","to":""}
+{"from":"程","op":"insert","to":"一作行"}
+{"from":"落","op":"insert","to":"一作蕩"}
+{"from":"船","to":"舡"}
+{"from":"旅","op":"insert","to":"一作估"}
+{"from":"寄","to":"𭔃"}

@@ -1,1 +1,3 @@
-{"from":"","to":""}
+{"from":"殿","op":"insert","to":"一云天上"}
+{"from":"館","to":"舘"}
+{"from":"上","op":"insert","to":"一云使"}

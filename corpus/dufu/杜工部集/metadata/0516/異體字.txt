@@ -1,1 +1,5 @@
-{"from":"","to":""}
+{"from":"路","op":"insert","to":"晉作岸"}
+{"from":"減","op":"insert","to":"晉作檢"}
+{"from":"覺","op":"insert","to":"一云竟。一云與"}
+{"from":"往","to":"徃"}
+{"from":"疏","to":"踈"}

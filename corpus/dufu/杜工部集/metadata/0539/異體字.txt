@@ -1,1 +1,8 @@
-{"from":"","to":""}
+{"from":"還","to":"𮟃"}
+{"from":"揚","to":"楊"}
+{"from":"遙","to":"遥"}
+{"from":"春","op":"insert","to":"一作花"}
+{"from":"可","op":"insert","to":"樊作更"}
+{"from":"歲","to":"歳"}
+{"from":"鄕","to":"郷"}
+{"from":"鄕","op":"insert","to":"一作春"}

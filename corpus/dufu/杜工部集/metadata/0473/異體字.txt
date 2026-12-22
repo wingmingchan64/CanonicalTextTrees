@@ -1,1 +1,5 @@
-{"from":"","to":""}
+{"from":"苦","op":"insert","to":"一云暮"}
+{"from":"經","op":"insert","to":"一云驚"}
+{"from":"熨","op":"insert","to":"一云衣"}
+{"from":"寄","to":"𭔃"}
+{"from":"深","to":"𭰹"}

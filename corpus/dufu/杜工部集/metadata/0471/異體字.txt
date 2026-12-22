@@ -1,1 +1,6 @@
-{"from":"","to":""}
+{"from":"細","op":"insert","to":"一云常時"}
+{"from":"欲","to":"豈"}
+{"from":"欲","op":"insert","to":"刊作初。陳作欲"}
+{"from":"關","to":"𨵿"}
+{"from":"滿","to":"𣼛"}
+{"from":"團","op":"insert","to":"一云欄"}

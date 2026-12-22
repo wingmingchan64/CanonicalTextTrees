@@ -3,14 +3,3 @@
 {"scope":"遠","src_path":"WANGZHU,0543,1,5"}
 {"scope":"客","src_path":"WANGZHU,0543,1,6","op":"insert"}
 {"scope":"有","src_path":"WANGZHU,0543,1,7","op":"insert"}
-{"scope":"","src_path":"WANGZHU,0543,1,8"}
-{"scope":"","src_path":"WANGZHU,0543,1,9"}
-{"scope":"","src_path":"WANGZHU,0543,1,10"}
-{"scope":"","src_path":"WANGZHU,0543,1,11"}
-{"scope":"","src_path":"WANGZHU,0543,1,12"}
-{"scope":"","src_path":"WANGZHU,0543,1,13"}
-{"scope":"","src_path":"WANGZHU,0543,1,14"}
-{"scope":"","src_path":"WANGZHU,0543,1,15"}
-{"scope":"","src_path":"WANGZHU,0543,1,16"}
-{"scope":"","src_path":"WANGZHU,0543,1,17"}
-{"scope":"","src_path":"WANGZHU,0543,1,18"}

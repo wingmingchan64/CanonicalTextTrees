@@ -1,1 +1,5 @@
-{"from":"","to":""}
+{"from":"嶒","op":"insert","to":"一云危稜"}
+{"from":"立","op":"insert","to":"一作列"}
+{"from":"歸","op":"insert","to":"一作回"}
+{"from":"栝","op":"insert","to":"晉作閣"}
+{"from":"高","to":"髙"}

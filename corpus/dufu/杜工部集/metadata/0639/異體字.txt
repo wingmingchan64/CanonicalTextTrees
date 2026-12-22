@@ -1,1 +1,4 @@
-{"from":"","to":""}
+{"from":"收","to":"WANGZHU,0639,1,3"}
+{"from":"總","to":"WANGZHU,0639,1,4"}
+{"from":"戎","to":"WANGZHU,0639,1,5","op":"insert"}
+{"from":"機","to":"WANGZHU,0639,1,6","op":"insert"}

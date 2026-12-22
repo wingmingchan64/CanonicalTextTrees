@@ -1,1 +1,3 @@
-{"from":"","to":""}
+{"from":"迥","to":"WANGZHU,0662,1,3"}
+{"from":"遺","to":"WANGZHU,0662,1,4","op":"insert"}
+{"from":"鬢","to":"WANGZHU,0662,1,5"}

@@ -1,1 +1,3 @@
-{"from":"","to":""}
+{"from":"壁","op":"insert","to":"一云座"}
+{"from":"海","op":"insert","to":"一作水"}
+{"from":"遠","to":"逺"}
