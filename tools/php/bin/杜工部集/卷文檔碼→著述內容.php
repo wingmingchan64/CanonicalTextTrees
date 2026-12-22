@@ -84,8 +84,6 @@ file_put_contents(
 //print_r( $正文樹 );
 
 
-
-
 function 生成杜工部集正文樹( string $版文檔碼, bool $含異體字 = false ) :
 	array
 {
