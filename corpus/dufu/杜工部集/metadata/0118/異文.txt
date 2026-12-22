@@ -1,7 +1,2 @@
-{"scope":"1759,3,1,1","src_path":"WANGZHU,0118,1,4"}
-{"scope":"1759,3,1,2","src_path":"WANGZHU,0118,1,4"}
-{"scope":"絕","src_path":"WANGZHU,0118,1,5"}
-{"scope":"高","src_path":"WANGZHU,0118,1,6"}
-{"scope":"彩","src_path":"WANGZHU,0118,1,7"}
-{"scope":"盜","src_path":"WANGZHU,0118,1,8"}
-{"scope":"衷","src_path":"WANGZHU,0118,1,9"}
+{"scope":"彩","src_path":"WANGZHU,0118,1,4"}
+{"scope":"衷","src_path":"WANGZHU,0118,1,5"}
