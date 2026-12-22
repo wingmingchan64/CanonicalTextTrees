@@ -41,13 +41,13 @@ else
 }
 
 // store trees only without 異體字
-if( !$包括異體字 )
+for( $i = $start; $i < $end; $i++ )
 {
-	for( $i = $start; $i < $end; $i++ )
+	$版文檔碼 = 修復文檔碼( $i );
+	$正文樹 = 生成杜工部集正文樹( $版文檔碼, $包括異體字 );
+
+	if( !$包括異體字 )
 	{
-		$版文檔碼 = 修復文檔碼( $i );
-		$正文樹 = 生成杜工部集正文樹( $版文檔碼, $包括異體字 );
-	
 		file_put_contents(
 			$folder . 'base_text' . DIRECTORY_SEPARATOR .
 			$版文檔碼 . '.json',
@@ -56,6 +56,7 @@ if( !$包括異體字 )
 				JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT ) );
 	}
 }
+
 
 $md_contents = "<h1>${文檔名}</h1>" . NL . NL;
 
