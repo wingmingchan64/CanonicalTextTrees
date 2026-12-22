@@ -4,3 +4,4 @@
 {"scope":"變","src_path":"WANGZHU,0090,1,6"}
 {"scope":"變","src_path":"WANGZHU,0090,1,7","op":"insert"}
 {"scope":"胝","src_path":"WANGZHU,0090,1,8"}
+{"scope":"寥","src_path":"WANGZHU,0090,1,9"}
