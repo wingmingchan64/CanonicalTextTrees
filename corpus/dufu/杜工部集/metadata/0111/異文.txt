@@ -1,2 +1,2 @@
-{"scope":"泝","src_path":"WANGZHU,0111,1,4"}
-{"scope":"餐","src_path":"WANGZHU,0111,1,6"}
+{"scope":"泝","src_path":"WANGZHU,0111,1,3"}
+{"scope":"餐","src_path":"WANGZHU,0111,1,4"}
