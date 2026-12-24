@@ -27,8 +27,8 @@ $版詩碼_默詩碼 = json_decode(
 $paths = array();
 $contents = array();
 
-$start = 1;
-$end   = 165;
+$start = 165;
+$end   = 214;
 $包括異體字 = true;
 
 if( $包括異體字 )
