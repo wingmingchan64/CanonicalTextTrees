@@ -240,7 +240,7 @@ foreach( $版詩碼s as $版詩碼 )
 				// 序言異文: replace
 				elseif( count( $默路徑 ) == 2 && $step == '3' )
 				{
-					echo "processing 序言", NL;
+					//echo "processing 序言", NL;
 					
 					if( 有序言( $默文檔碼 ) )
 					{
