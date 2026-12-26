@@ -48,7 +48,7 @@ for( $i = $start; $i < $end; $i++ )
 	
 	if( $版文檔碼 == '0228' )
 	{
-		print_r( $正文樹 );
+		//print_r( $正文樹 );
 	}
 
 	if( !$包括異體字 )
@@ -240,10 +240,13 @@ foreach( $版詩碼s as $版詩碼 )
 				// 序言異文: replace
 				elseif( count( $默路徑 ) == 2 && $step == '3' )
 				{
+					echo "processing 序言", NL;
+					
 					if( 有序言( $默文檔碼 ) )
 					{
 						$序言 = $異文;
 					}
+					
 					$path_exist = false;
 					break;
 				}
@@ -313,7 +316,7 @@ foreach( $版詩碼s as $版詩碼 )
 		if( $序言 !== '' )
 		{
 			// replace
-			$詩題contents .= NL . $序言;
+			$詩題contents .= NL . NL . $序言;
 		}
 		else
 		{
