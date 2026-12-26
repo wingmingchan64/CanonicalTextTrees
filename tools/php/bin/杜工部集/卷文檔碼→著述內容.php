@@ -316,7 +316,7 @@ foreach( $版詩碼s as $版詩碼 )
 		if( $序言 !== '' )
 		{
 			// replace
-			$詩題contents .= NL . NL . $序言;
+			$詩題contents .= NL . NL . NL . $序言;
 		}
 		else
 		{
