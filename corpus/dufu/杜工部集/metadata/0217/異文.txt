@@ -1,2 +1,2 @@
-{"scope":"洮","src_path":"WANGZHU,0217,1,4"}
-{"scope":"甥","src_path":"WANGZHU,0217,1,10"}
+{"scope":"洮","src_path":"WANGZHU,0217,1,3"}
+{"scope":"甥","src_path":"WANGZHU,0217,1,4"}
