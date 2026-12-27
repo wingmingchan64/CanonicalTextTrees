@@ -27,8 +27,9 @@ $版詩碼_默詩碼 = json_decode(
 $paths = array();
 $contents = array();
 
-$start = 214;
-$end   = 258;
+$start = 258;
+$mid   = 258;
+$end   = 305;
 $包括異體字 = true;
 
 if( $包括異體字 )
@@ -51,7 +52,7 @@ for( $i = $start; $i < $end; $i++ )
 		//print_r( $正文樹 );
 	}
 
-	if( !$包括異體字 )
+	if( !$包括異體字 && $i >= $mid )
 	{
 		file_put_contents(
 			$folder . 'base_text' . DIRECTORY_SEPARATOR .
