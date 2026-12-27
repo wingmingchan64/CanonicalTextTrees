@@ -2,4 +2,4 @@
 {"scope":"物","src_path":"WANGZHU,0257,1,4"}
 {"scope":"見","src_path":"WANGZHU,0257,1,5"}
 {"scope":"今","src_path":"WANGZHU,0257,1,6"}
-{"scope":"夕","src_path":"WANGZHU,0257,1,6"}
+{"scope":"夕","src_path":"WANGZHU,0257,1,7"}
