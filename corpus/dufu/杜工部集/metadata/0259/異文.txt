@@ -1,7 +1,1 @@
-{"scope":"寇","src_path":"WANGZHU,0259,1,3"}
-{"scope":"柏","src_path":"WANGZHU,0259,1,4"}
-{"scope":"昏","src_path":"WANGZHU,0259,1,5"}
-{"scope":"高","src_path":"WANGZHU,0259,1,6"}
-{"scope":"溫","src_path":"WANGZHU,0259,1,7"}
-{"scope":"絕","src_path":"WANGZHU,0259,1,8"}
-{"scope":"回","src_path":"WANGZHU,0259,1,9"}
+{"scope":"回","src_path":"WANGZHU,0259,1,3"}
