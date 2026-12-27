@@ -6,3 +6,5 @@
 {"scope":"展","src_path":"WANGZHU,0253,1,8"}
 {"scope":"潁","src_path":"WANGZHU,0253,1,9"}
 {"scope":"名","src_path":"WANGZHU,0253,1,10"}
+{"scope":"主","src_path":"WANGZHU,0253,1,11"}
+{"scope":"要","src_path":"WANGZHU,0253,1,12"}
