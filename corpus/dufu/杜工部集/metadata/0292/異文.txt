@@ -1,7 +1,3 @@
-{"scope":"高","src_path":"WANGZHU,0292,1,3"}
-{"scope":"隴","src_path":"WANGZHU,0292,1,4"}
-{"scope":"涌","src_path":"WANGZHU,0292,1,5"}
-{"scope":"久","src_path":"WANGZHU,0292,1,6"}
-{"scope":"修","src_path":"WANGZHU,0292,1,7"}
-{"scope":"呂","src_path":"WANGZHU,0292,1,8"}
-{"scope":"世","src_path":"WANGZHU,0292,1,9"}
+{"scope":"隴","src_path":"WANGZHU,0292,1,3"}
+{"scope":"涌","src_path":"WANGZHU,0292,1,4"}
+{"scope":"修","src_path":"WANGZHU,0292,1,5"}
