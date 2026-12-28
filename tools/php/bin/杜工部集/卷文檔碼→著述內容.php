@@ -16,6 +16,9 @@ require_once(
 $著述碼 = 'WANGZHU';
 $folder = dirname( __DIR__, 4 ) . DIRECTORY_SEPARATOR .
 	get_ctt_folder( $著述碼 ) . DIRECTORY_SEPARATOR;
+$版文檔碼_默文檔碼 = json_decode(
+	file_get_contents( $folder . '版文檔碼_默文檔碼.json' ),
+	true );
 $版文檔碼_卷文檔碼 = json_decode(
 	file_get_contents( $folder . '版文檔碼_卷文檔碼.json' ),
 	true );
@@ -65,7 +68,6 @@ for( $i = $start; $i < $end; $i++ )
 				JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT ) );
 	}
 	//print_r( $正文樹 );
-
 }
 
 
@@ -105,13 +107,22 @@ function 生成杜工部集正文樹( string $版文檔碼, bool $含異體字 =
 {
 	global $著述碼;
 	global $folder;
+	global $版文檔碼_默文檔碼;
 	global $版文檔碼_卷文檔碼;
 	global $版文檔碼_版詩碼;
 	global $版詩碼_默詩碼;
 	global $paths;
 	global $contents;
 	
+	$默文檔碼 = $版文檔碼_默文檔碼[ $版文檔碼 ];
 	$卷文檔碼 = $版文檔碼_卷文檔碼[ $版文檔碼 ];
+	$正文樹set = false;
+	
+	if( $默文檔碼 == '3955' )
+	{
+		$正文樹 = 提取基準正文樹( $默文檔碼 );
+		$正文樹set = true;
+	}
 	
 	// common code
 	$版詩碼s = $版文檔碼_版詩碼[ $版文檔碼 ];
@@ -172,7 +183,7 @@ foreach( $版詩碼s as $版詩碼 )
 		throw new DocumentIDNotFoundException( '無此文檔碼。' );
 	}
 	
-	if( $是組詩 )
+	if( $是組詩 && !$正文樹set )
 	{
 		$正文樹 = 提取基準正文樹( $默詩碼 );
 		添加標點符號( $正文樹 );
@@ -180,16 +191,9 @@ foreach( $版詩碼s as $版詩碼 )
 	else
 	{
 		// 版本不是組詩，但默認版本是
-		if( 是組詩( $默文檔碼 ) )
+		if( 是組詩( $默文檔碼 ) && !$正文樹set )
 		{
-			if( $默文檔碼 == '3955' )
-			{
-				$正文樹 = 提取基準正文樹( $默文檔碼 );
-			}
-			else
-			{
-				$正文樹 = 提取基準正文樹( $默詩碼 );
-			}
+			$正文樹 = 提取基準正文樹( $默詩碼 );
 		}
 		else
 		{
@@ -197,7 +201,7 @@ foreach( $版詩碼s as $版詩碼 )
 		}
 		添加標點符號( $正文樹 );
 	}
-	print_r( $正文樹 );
+	//print_r( $正文樹 );
 	
 	if( is_null( $mm_tree ) )
 	{} // do nothing
