@@ -27,9 +27,12 @@ $版詩碼_默詩碼 = json_decode(
 $paths = array();
 $contents = array();
 
-$start = 258;
+//$start = 258;
 $mid   = 258;
-$end   = 305;
+//$end   = 305;
+$start = 279;
+$end   = 280;
+
 $包括異體字 = true;
 
 if( $包括異體字 )
@@ -138,7 +141,7 @@ if( file_exists( $mm_tree_path ) )
 {
 	$mm_tree = 提取後設資料樹( $著述碼, $版文檔碼 );
 	
-	$類別 = array( '序言','題注','原注','異文','注釋','夾注','附錄' );
+	$類別 = array( '題注','序言','副題','原注','異文','注釋','夾注','附錄' );
 	
 	if( !$含異體字 )
 	{
@@ -212,8 +215,22 @@ foreach( $版詩碼s as $版詩碼 )
 				{
 					$異文 = 修復文字( $異文 );
 				}
-
-				$op = $parts[ 5 ];
+				
+				if( $異文 == '空語鏈' )
+				{
+					$異文 = '';
+				}
+				//echo "break", NL;
+				//echo $異文, NL;
+				if( count( $parts ) > 5 )
+				{
+					$op = $parts[ 5 ];
+				}
+				else
+				{
+					$op = 'replace';
+				}
+				//echo $op, NL;
 			}
 			
 			$pointer = &$正文樹;
