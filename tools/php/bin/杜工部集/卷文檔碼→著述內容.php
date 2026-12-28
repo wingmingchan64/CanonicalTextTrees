@@ -355,7 +355,13 @@ foreach( $版詩碼s as $版詩碼 )
 		$題注set = true;
 	}
 	
-	if( array_key_exists( 序言, $正文樹[ $默文檔碼 ] ) )
+	if( $正文樹set && 
+		array_key_exists( 序言, $組詩正文樹[ $默文檔碼 ] ) )
+	{
+		$詩文contents .= $序言 . NL . NL;
+	}	
+	
+	elseif( array_key_exists( 序言, $正文樹[ $默文檔碼 ] ) )
 	{
 		if( $序言 !== '' )
 		{
