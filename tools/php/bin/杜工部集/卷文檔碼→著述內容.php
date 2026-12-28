@@ -197,7 +197,7 @@ foreach( $版詩碼s as $版詩碼 )
 		}
 		添加標點符號( $正文樹 );
 	}
-	//print_r( $正文樹 );
+	print_r( $正文樹 );
 	
 	if( is_null( $mm_tree ) )
 	{} // do nothing
