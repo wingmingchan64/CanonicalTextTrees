@@ -30,11 +30,11 @@ $版詩碼_默詩碼 = json_decode(
 $paths = array();
 $contents = array();
 
-//$start = 258;
+$start = 258;
 $mid   = 258;
-//$end   = 305;
-$start = 279;
 $end   = 280;
+//$start = 279;
+//$end   = 280;
 
 $包括異體字 = true;
 
