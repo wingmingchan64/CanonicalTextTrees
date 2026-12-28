@@ -1,4 +1,1 @@
-{"scope":"遠","src_path":"WANGZHU,0304,1,4"}
-{"scope":"鐘","src_path":"WANGZHU,0304,1,5"}
-{"scope":"尙","src_path":"WANGZHU,0304,1,6"}
-{"scope":"峯","src_path":"WANGZHU,0304,1,7"}
+{"scope":"鐘","src_path":"WANGZHU,0304,1,4"}
