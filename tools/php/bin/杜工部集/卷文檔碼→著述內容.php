@@ -118,6 +118,8 @@ function 生成杜工部集正文樹( string $版文檔碼, bool $含異體字 =
 	$卷文檔碼 = $版文檔碼_卷文檔碼[ $版文檔碼 ];
 	$正文樹set = false;
 	$帶序言組詩 = array( '3955' );
+	$序言set = false;
+
 	//print_r( $默文檔碼 );
 	
 	if( count( $默文檔碼 ) == 1 && 
@@ -355,10 +357,11 @@ foreach( $版詩碼s as $版詩碼 )
 		$題注set = true;
 	}
 	
-	if( $正文樹set && 
+	if( $正文樹set && !$序言set &&
 		array_key_exists( 序言, $組詩正文樹[ $默文檔碼 ] ) )
 	{
 		$詩文contents .= $序言 . NL . NL;
+		$序言set = true;
 	}	
 	
 	elseif( array_key_exists( 序言, $正文樹[ $默文檔碼 ] ) )
