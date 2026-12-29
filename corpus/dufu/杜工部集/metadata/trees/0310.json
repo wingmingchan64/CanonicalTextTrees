@@ -1,19 +1,19 @@
 {
     "WANGZHU": {
         "0310": {
+            "異體字": {
+                "5934,3,1,6": "髙",
+                "5934,4,2,3": "歳"
+            },
             "異文": {
-                "5934,3,1,6": {
-                    "WANGZHU,0310,1,3": "replace"
-                },
                 "5934,3,2,5": {
-                    "WANGZHU,0310,1,4": "insert"
+                    "WANGZHU,0310,1,3": "insert"
                 },
                 "5934,4,2,3": {
-                    "WANGZHU,0310,1,5": "replace",
-                    "WANGZHU,0310,1,6": "insert"
+                    "WANGZHU,0310,1,4": "insert"
                 },
                 "5934,5,1,4": {
-                    "WANGZHU,0310,1,7": "replace"
+                    "WANGZHU,0310,1,5": "replace"
                 }
             }
         }
