@@ -1,3 +1,2 @@
-{"scope":"5609,3,2,1","src_path":"WANGZHU,0315,1,4"}
-{"scope":"5609,3,2,7","src_path":"WANGZHU,0315,1,5"}
-{"scope":"5609,9,1,7","src_path":"WANGZHU,0315,1,6","op":"insert"}
+{"scope":"5609,3,2,7","src_path":"WANGZHU,0315,1,4"}
+{"scope":"5609,9,1,7","src_path":"WANGZHU,0315,1,5","op":"insert"}
