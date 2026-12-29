@@ -1,3 +1,0 @@
-{"scope":"楫","src_path":"WANGZHU,0321,1,3"}
-{"scope":"賓","src_path":"WANGZHU,0321,1,4"}
-{"scope":"靜","src_path":"WANGZHU,0321,1,5"}
