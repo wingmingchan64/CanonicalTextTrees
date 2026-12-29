@@ -19,7 +19,7 @@ require_once(
 
 $multi = true;
 //$卷次 = '一';
-$start = 305;
+$start = 285;
 //$end   = 305;
 //$start = 279;
 $end   = 348;
