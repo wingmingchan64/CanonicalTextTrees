@@ -31,7 +31,7 @@ $paths = array();
 $contents = array();
 
 //$start = 1;
-$start = 305;
+$start = 258;
 $mid   = 258;
 $end   = 348;
 //$start = 279;
