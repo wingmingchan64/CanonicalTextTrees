@@ -1,4 +1,1 @@
-{"scope":"楫","src_path":"WANGZHU,0335,1,3"}
-{"scope":"遲","src_path":"WANGZHU,0335,1,4"}
-{"scope":"栝","src_path":"WANGZHU,0335,1,5"}
-{"scope":"滿","src_path":"WANGZHU,0335,1,6"}
+{"scope":"栝","src_path":"WANGZHU,0335,1,3"}
