@@ -1,7 +1,1 @@
-{"scope":"賓","src_path":"WANGZHU,0332,1,3"}
-{"scope":"楫","src_path":"WANGZHU,0332,1,4"}
-{"scope":"淡","src_path":"WANGZHU,0332,1,5"}
-{"scope":"沒","src_path":"WANGZHU,0332,1,6"}
-{"scope":"眾","src_path":"WANGZHU,0332,1,7"}
-{"scope":"世","src_path":"WANGZHU,0332,1,8"}
-{"scope":"歲","src_path":"WANGZHU,0332,1,9"}
+{"scope":"淡","src_path":"WANGZHU,0332,1,3"}
