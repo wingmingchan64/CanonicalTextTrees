@@ -4,4 +4,3 @@
 {"scope":"荒","src_path":"WANGZHU,0368,1,6"}
 {"scope":"林","src_path":"WANGZHU,0368,1,7"}
 {"scope":"林","src_path":"WANGZHU,0368,1,8","op":"insert"}
-{"scope":"聯","src_path":"WANGZHU,0368,1,9"}
