@@ -1,6 +1,1 @@
-{"scope":"滿","src_path":"WANGZHU,0370,1,3"}
-{"scope":"虛","src_path":"WANGZHU,0370,1,4"}
-{"scope":"燕","src_path":"WANGZHU,0370,1,5"}
-{"scope":"河","src_path":"WANGZHU,0370,1,6","op":"insert"}
-{"scope":"騎","src_path":"WANGZHU,0370,1,7"}
-{"scope":"階","src_path":"WANGZHU,0370,1,8"}
+{"scope":"河","src_path":"WANGZHU,0370,1,3","op":"insert"}
