@@ -1,12 +1,3 @@
-{"scope":"遙","src_path":"WANGZHU,0375,1,3"}
-{"scope":"高","src_path":"WANGZHU,0375,1,4"}
-{"scope":"栖","src_path":"WANGZHU,0375,1,5"}
-{"scope":"畝","src_path":"WANGZHU,0375,1,6"}
-{"scope":"滿","src_path":"WANGZHU,0375,1,7"}
-{"scope":"乘","src_path":"WANGZHU,0375,1,8"}
-{"scope":"皋","src_path":"WANGZHU,0375,1,9"}
-{"scope":"關","src_path":"WANGZHU,0375,1,10"}
-{"scope":"0053,12,2,2","src_path":"WANGZHU,0375,1,11","op":"insert"}
-{"scope":"卻","src_path":"WANGZHU,0375,1,12"}
-{"scope":"卻","src_path":"WANGZHU,0375,1,13","op":"insert"}
-{"scope":"倚","src_path":"WANGZHU,0375,1,14"}
+{"scope":"0053,12,2,2","src_path":"WANGZHU,0375,1,3","op":"insert"}
+{"scope":"卻","src_path":"WANGZHU,0375,1,4"}
+{"scope":"卻","src_path":"WANGZHU,0375,1,5","op":"insert"}
