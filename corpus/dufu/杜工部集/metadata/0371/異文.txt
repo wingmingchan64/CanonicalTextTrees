@@ -1,2 +1,1 @@
-{"scope":"搖","src_path":"WANGZHU,0371,1,3"}
 {"scope":"蔓","src_path":"WANGZHU,0371,1,4"}
