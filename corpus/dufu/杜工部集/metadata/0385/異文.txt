@@ -1,2 +1,2 @@
-{"scope":"檢","src_path":"WANGZHU,0385,1,5"}
-{"scope":"揚","src_path":"WANGZHU,0385,1,6"}
+{"scope":"檢","src_path":"WANGZHU,0385,1,3"}
+{"scope":"揚","src_path":"WANGZHU,0385,1,4"}

@@ -31,11 +31,9 @@ $paths = array();
 $contents = array();
 
 //$start = 1;
-$start = 258;
-$mid   = 258;
-$end   = 348;
-//$start = 279;
-//$end   = 280;
+$start = 348;
+//$mid   = 258;
+$end   = 417;
 
 $包括異體字 = true;
 
@@ -333,7 +331,8 @@ foreach( $版詩碼s as $版詩碼 )
 			elseif( $op == 'insert' )
 			{
 				//echo "Inserting", NL;
-				//echo "異文:" . $異文, NL;
+				echo "異文:" . $異文, NL;
+				echo ((is_array($異文)) ?  "true":"false"), NL;
 				$pointer .= "[${異文}]";
 			}
 			elseif( $op == 'graft' )
