@@ -1,5 +1,1 @@
-{"scope":"遙","src_path":"WANGZHU,0402,1,3"}
-{"scope":"祿","src_path":"WANGZHU,0402,1,4"}
-{"scope":"歌","src_path":"WANGZHU,0402,1,5"}
 {"scope":"回","src_path":"WANGZHU,0402,1,6"}
-{"scope":"飆","src_path":"WANGZHU,0402,1,7"}
