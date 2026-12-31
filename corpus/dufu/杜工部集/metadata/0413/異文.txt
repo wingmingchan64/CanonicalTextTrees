@@ -1,2 +1,0 @@
-{"scope":"別","src_path":"WANGZHU,0413,1,4"}
-{"scope":"聰","src_path":"WANGZHU,0413,1,5"}
