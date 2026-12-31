@@ -331,8 +331,7 @@ foreach( $版詩碼s as $版詩碼 )
 			elseif( $op == 'insert' )
 			{
 				//echo "Inserting", NL;
-				echo "異文:" . $異文, NL;
-				echo ((is_array($異文)) ?  "true":"false"), NL;
+				//echo "異文:" . $異文, NL;
 				$pointer .= "[${異文}]";
 			}
 			elseif( $op == 'graft' )
