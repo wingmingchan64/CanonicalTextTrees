@@ -31,7 +31,7 @@ $paths = array();
 $contents = array();
 
 //$start = 1;
-$start = 348;
+$start = 258;
 //$mid   = 258;
 $end   = 417;
 
@@ -338,11 +338,6 @@ foreach( $版詩碼s as $版詩碼 )
 			{
 				//echo "Inserting", NL;
 				//echo "異文:" . $異文, NL;
-				if( $版文檔碼 == '0407' )
-				{
-					echo "Inserting", NL;
-					print_r( $pointer );
-				}
 				$pointer .= "[${異文}]";
 			}
 			elseif( $op == 'graft' )
