@@ -307,6 +307,12 @@ foreach( $版詩碼s as $版詩碼 )
 				{
 					$pointer = &$pointer[ $step ];
 				}
+				// scoped
+				elseif( strpos( $step, '-' ) !== false )
+				{
+					[ $start, $end ] = explode( '-', $step );
+					$pointer = &$pointer[ $end ];
+				}
 				else
 				{
 					$path_exist = false;
@@ -332,6 +338,11 @@ foreach( $版詩碼s as $版詩碼 )
 			{
 				//echo "Inserting", NL;
 				//echo "異文:" . $異文, NL;
+				if( $版文檔碼 == '0407' )
+				{
+					echo "Inserting", NL;
+					print_r( $pointer );
+				}
 				$pointer .= "[${異文}]";
 			}
 			elseif( $op == 'graft' )
