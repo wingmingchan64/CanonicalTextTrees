@@ -1,4 +1,4 @@
 {"scope":"況","src_path":"WANGZHU,0260,1,4"}
-{"scope":"3863,9,1,5","src_path":"WANGZHU,0260,1,5"}
+{"scope":"3863,9,1,5","src_path":"WANGZHU,0260,1,5","op":"insert"}
 {"scope":"特","src_path":"WANGZHU,0260,1,6"}
 {"scope":"青","src_path":"WANGZHU,0260,1,7"}
