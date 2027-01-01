@@ -5,3 +5,5 @@
 {"scope":"右","src_path":"WANGZHU,0274,1,7","op":"insert"}
 {"scope":"里","src_path":"WANGZHU,0274,1,8","op":"insert"}
 {"scope":"凰","src_path":"WANGZHU,0274,1,9"}
+{"scope":"麒","src_path":"WANGZHU,0274,1,10"}
+{"scope":"麟","src_path":"WANGZHU,0274,1,11"}
