@@ -254,7 +254,8 @@
                     "WANGZHU,0279,1,49": "replace"
                 },
                 "3955,7,225,2,1": {
-                    "WANGZHU,0279,1,50": "replace"
+                    "WANGZHU,0279,1,50": "replace",
+                    "WANGZHU,0279,1,51": "insert"
                 },
                 "3955,7,231,1,1": {
                     "WANGZHU,0279,1,61": "replace"
