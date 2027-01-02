@@ -1,2 +1,3 @@
 {"scope":"作","src_path":"WANGZHU,0281,1,3"}
-{"scope":"跛","src_path":"WANGZHU,0281,1,4"}
+{"scope":"馬","src_path":"WANGZHU,0281,1,4"}
+{"scope":"跛","src_path":"WANGZHU,0281,1,5"}
